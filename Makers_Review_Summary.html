@@ -1,0 +1,548 @@
+<title>PYP Makers Lab Review</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="A curriculum review of the Fountainhead School PYP Makers Lab programme for Grades 2–6. Examines STEAM strand representation, progression across grades, and pedagogy supporting learning through making. Includes a strengths and areas-for-development analysis and four recommendations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* Layout: single-column report, max 820px, sections divided by ruled headings */
+  :root {
+    --navy:        #1b2a4a;
+    --navy-mid:    #253761;
+    --teal:        #1e9e8a;
+    --teal-light:  #e6f7f5;
+    --green:       #2e8b57;
+    --amber:       #d98a1a;
+    --amber-light: #fdf3e3;
+    --red:         #c9463a;
+    --red-light:   #fdecea;
+    --text:        #1e2535;
+    --muted:       #5e6a82;
+    --light:       #8c96aa;
+    --bg:          #f7f8fc;
+    --surface:     #ffffff;
+    --border:      #e2e6ef;
+    --tag-bg:      #eef1f8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --navy:        #d0d9ee;
+      --navy-mid:    #b8c4de;
+      --teal:        #3dbfaa;
+      --teal-light:  #0d2e2a;
+      --green:       #4dba80;
+      --amber:       #e8a030;
+      --amber-light: #2a1e08;
+      --red:         #e06b62;
+      --red-light:   #2e0f0d;
+      --text:        #e8ecf5;
+      --muted:       #9ba8be;
+      --light:       #6d7a92;
+      --bg:          #111827;
+      --surface:     #1a2235;
+      --border:      #2a3550;
+      --tag-bg:      #1f2d44;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --navy:        #d0d9ee;
+    --navy-mid:    #b8c4de;
+    --teal:        #3dbfaa;
+    --teal-light:  #0d2e2a;
+    --green:       #4dba80;
+    --amber:       #e8a030;
+    --amber-light: #2a1e08;
+    --red:         #e06b62;
+    --red-light:   #2e0f0d;
+    --text:        #e8ecf5;
+    --muted:       #9ba8be;
+    --light:       #6d7a92;
+    --bg:          #111827;
+    --surface:     #1a2235;
+    --border:      #2a3550;
+    --tag-bg:      #1f2d44;
+    color-scheme: dark;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { font-size: 16px; }
+  body {
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    -webkit-font-smoothing: antialiased;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 0;
+  }
+
+  /* ── HEADER ── */
+  header {
+    background: linear-gradient(135deg, #0f1d36 0%, #1b2a4a 55%, #223358 100%);
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+    margin-left: calc(-1 * max(16px, env(safe-area-inset-left, 0px)));
+    margin-right: calc(-1 * max(16px, env(safe-area-inset-right, 0px)));
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  header::before {
+    content: ''; position: absolute;
+    top: -120px; right: -120px;
+    width: 380px; height: 380px; border-radius: 50%;
+    border: 1.5px solid rgba(255,255,255,.05);
+    pointer-events: none;
+  }
+  header::after {
+    content: ''; position: absolute;
+    bottom: -60px; left: 30px;
+    width: 240px; height: 240px; border-radius: 50%;
+    border: 1px solid rgba(255,255,255,.04);
+    pointer-events: none;
+  }
+  .header-inner {
+    max-width: 820px; margin: 0 auto;
+    padding: 56px 0 48px;
+    position: relative; z-index: 2;
+  }
+  .back-link {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 11px; font-weight: 600; letter-spacing: .1em;
+    text-transform: uppercase; color: rgba(255,255,255,.5);
+    text-decoration: none; margin-bottom: 24px;
+    transition: color .2s;
+  }
+  .back-link:hover { color: var(--teal); }
+  .back-link svg { width: 14px; height: 14px; }
+  .school-tag {
+    display: inline-flex; align-items: center; gap: 7px;
+    font-size: 11px; font-weight: 600; letter-spacing: .13em;
+    text-transform: uppercase; color: var(--teal);
+    border: 1px solid rgba(30,158,138,.4);
+    padding: 4px 13px; border-radius: 3px; margin-bottom: 20px;
+  }
+  .school-tag::before {
+    content: ''; width: 6px; height: 6px;
+    border-radius: 50%; background: var(--teal); flex-shrink: 0;
+  }
+  header h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 700; line-height: 1.25;
+    color: #fff; margin-bottom: 12px;
+  }
+  .header-meta {
+    display: flex; flex-wrap: wrap; gap: 16px; margin-top: 20px;
+  }
+  .meta-chip {
+    font-size: 11px; font-weight: 500; letter-spacing: .06em;
+    color: rgba(255,255,255,.5);
+    background: rgba(255,255,255,.07);
+    border: 1px solid rgba(255,255,255,.1);
+    padding: 4px 12px; border-radius: 20px;
+  }
+  .header-bar {
+    height: 4px;
+    background: linear-gradient(90deg, #1e9e8a 0%, #1bbfaa 55%, transparent 100%);
+    margin-left: calc(-1 * max(16px, env(safe-area-inset-left, 0px)));
+    margin-right: calc(-1 * max(16px, env(safe-area-inset-right, 0px)));
+  }
+
+  /* ── MAIN ── */
+  main {
+    flex: 1;
+    max-width: 820px; margin: 0 auto; width: 100%;
+    padding-block: 56px 72px;
+  }
+
+  /* ── CONTEXT ── */
+  .context-block {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--teal);
+    border-radius: 10px;
+    padding: 28px 32px;
+    margin-bottom: 52px;
+  }
+  .context-block h2 {
+    font-size: 10.5px; font-weight: 700; letter-spacing: .13em;
+    text-transform: uppercase; color: var(--teal);
+    margin-bottom: 16px;
+  }
+  .context-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .context-list li {
+    font-size: .9rem; color: var(--muted); line-height: 1.65;
+    padding-left: 20px; position: relative;
+  }
+  .context-list li::before {
+    content: ''; position: absolute; left: 0; top: .6em;
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--teal); flex-shrink: 0;
+  }
+  .research-qs {
+    margin-top: 14px; display: flex; flex-direction: column; gap: 8px;
+  }
+  .rq {
+    font-size: .88rem; color: var(--muted); line-height: 1.6;
+    padding: 10px 16px;
+    background: var(--teal-light);
+    border-radius: 6px;
+  }
+  .rq strong { color: var(--navy); font-weight: 600; }
+
+  /* ── SECTION ── */
+  .section { margin-bottom: 56px; }
+  .section-header {
+    display: flex; align-items: center; gap: 14px;
+    margin-bottom: 24px; padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  .section-num {
+    width: 32px; height: 32px; border-radius: 50%;
+    background: var(--navy); color: #fff;
+    font-size: 12px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+  .section-label-sm {
+    font-size: 10px; font-weight: 700; letter-spacing: .15em;
+    text-transform: uppercase; color: var(--teal);
+    display: block; margin-bottom: 2px;
+  }
+  .section h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.3rem; font-weight: 600; color: var(--navy);
+    line-height: 1.3; text-wrap: balance;
+  }
+
+  /* ── STRENGTHS / AFD TABLE ── */
+  .review-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
+    margin-bottom: 24px;
+  }
+  @media (max-width: 600px) { .review-grid { grid-template-columns: 1fr; } }
+
+  .col-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  .col-head {
+    padding: 12px 20px;
+    font-size: 10.5px; font-weight: 700; letter-spacing: .12em;
+    text-transform: uppercase;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .col-head.strengths { background: #e9f5ee; color: var(--green); }
+  .col-head.afd       { background: #fff4e5; color: var(--amber); }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .col-head.strengths { background: #0e2318; }
+    :root:not([data-theme="light"]) .col-head.afd       { background: #221508; }
+  }
+  :root[data-theme="dark"] .col-head.strengths { background: #0e2318; }
+  :root[data-theme="dark"] .col-head.afd       { background: #221508; }
+
+  .col-head svg { width: 14px; height: 14px; flex-shrink: 0; }
+  .col-items { padding: 16px 20px; display: flex; flex-direction: column; gap: 14px; }
+  .col-item { font-size: .88rem; line-height: 1.65; color: var(--muted); }
+  .col-item strong { color: var(--text); font-weight: 600; }
+
+  /* ── PROGRESSION TABLE ── */
+  .prog-table-wrap { overflow-x: auto; margin-bottom: 24px; border-radius: 10px; border: 1px solid var(--border); }
+  .prog-table {
+    width: 100%; border-collapse: collapse;
+    font-size: .82rem; min-width: 480px;
+  }
+  .prog-table th {
+    background: var(--navy);
+    color: rgba(255,255,255,.85);
+    font-size: 10px; font-weight: 600; letter-spacing: .1em;
+    text-transform: uppercase;
+    padding: 10px 14px; text-align: left;
+  }
+  .prog-table td {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+    color: var(--muted); line-height: 1.5;
+    vertical-align: top;
+  }
+  .prog-table tr:last-child td { border-bottom: none; }
+  .prog-table td:first-child { font-weight: 600; color: var(--text); white-space: nowrap; }
+  .prog-table tr:nth-child(even) td { background: var(--tag-bg); }
+  .grade-cell { font-size: .8rem; }
+
+  /* ── RECOMMENDATIONS ── */
+  .rec-list { display: flex; flex-direction: column; gap: 18px; }
+  .rec-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 24px 28px;
+    display: flex; gap: 20px; align-items: flex-start;
+  }
+  .rec-num {
+    width: 36px; height: 36px; border-radius: 50%;
+    background: var(--navy); color: #fff;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 15px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0; margin-top: 2px;
+  }
+  .rec-body { flex: 1; min-width: 0; }
+  .rec-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.05rem; font-weight: 600; color: var(--navy);
+    margin-bottom: 8px; line-height: 1.4;
+  }
+  .rec-desc { font-size: .88rem; color: var(--muted); line-height: 1.65; }
+  .rec-desc strong { color: var(--text); font-weight: 600; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--navy);
+    color: rgba(255,255,255,.38);
+    text-align: center; font-size: 12px;
+    padding: 24px 40px; letter-spacing: .04em;
+    margin-left: calc(-1 * max(16px, env(safe-area-inset-left, 0px)));
+    margin-right: calc(-1 * max(16px, env(safe-area-inset-right, 0px)));
+  }
+  footer span { color: rgba(255,255,255,.6); }
+  footer a {
+    color: var(--teal); text-decoration: none; margin-left: 12px;
+  }
+  footer a:hover { text-decoration: underline; }
+</style>
+
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="back-link">
+      <svg fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"/></svg>
+      All Reports
+    </a>
+    <div class="school-tag">Fountainhead School · PYP</div>
+    <h1>A Review of the PYP Makers Lab Curriculum</h1>
+    <div class="header-meta">
+      <span class="meta-chip">Curriculum Review</span>
+      <span class="meta-chip">Grades 2–6</span>
+      <span class="meta-chip">STEAM</span>
+    </div>
+  </div>
+  <div class="header-bar"></div>
+</header>
+
+<main>
+
+  <!-- Context -->
+  <div class="context-block">
+    <h2>Context</h2>
+    <ul class="context-list">
+      <li>Fountainhead's Makers Lab (PYP Grades 2–6) gives students hands-on experience of designing and creating objects from everyday materials to develop understanding and application of STEAM.</li>
+      <li>This review examines three questions:</li>
+    </ul>
+    <div class="research-qs">
+      <div class="rq"><strong>(i)</strong> Representation of all STEAM strands</div>
+      <div class="rq"><strong>(ii)</strong> Progression across Grades 2–6 in concepts, materials and difficulty</div>
+      <div class="rq"><strong>(iii)</strong> Pedagogy supporting learning through making</div>
+    </div>
+    <ul class="context-list" style="margin-top:14px">
+      <li>Review was conducted against the school's own stated goals; no external framework was used.</li>
+    </ul>
+  </div>
+
+  <!-- Section 1: STEAM -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">1</div>
+      <div>
+        <span class="section-label-sm">Finding</span>
+        <h2>Representation of STEAM Strands</h2>
+      </div>
+    </div>
+
+    <div class="review-grid">
+      <div class="col-card">
+        <div class="col-head strengths">
+          <svg fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg>
+          Strengths
+        </div>
+        <div class="col-items">
+          <div class="col-item"><strong>Science:</strong> Strong representation of physics — electricity and circuits, magnetism, air/aerodynamics, force and motion, elastic energy.</div>
+          <div class="col-item"><strong>Technology &amp; Engineering:</strong> Students encounter a variety of materials and mechanisms, learning how components are connected and how they work together to make functional products.</div>
+          <div class="col-item"><strong>Arts:</strong> Embedded genuinely across the curriculum — both as the primary focus in craft activities and as scope for colour, appearance and decoration within science/engineering activities.</div>
+        </div>
+      </div>
+      <div class="col-card">
+        <div class="col-head afd">
+          <svg fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z"/></svg>
+          Areas for Development
+        </div>
+        <div class="col-items">
+          <div class="col-item"><strong>Science:</strong> Uneven distribution — light, heat and thermal energy have one activity each; <strong>biology/life science</strong> is limited. Whether this gap needs filling depends on the programme's intended goals.</div>
+          <div class="col-item"><strong>Technology &amp; Engineering:</strong> The <em>thinking in engineering</em> — identifying problems, making design decisions, testing, modifying — is not done by students. The engineering design process is largely carried out for them by facilitators.</div>
+          <div class="col-item"><strong>Mathematics:</strong> Measurement, geometry and proportion are inherent in most activities, but students are <strong>not required to use maths while making</strong>. Facilitators provide pre-shaped materials that only need to be joined, removing the need for mathematical thinking.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Section 2: Progression -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">2</div>
+      <div>
+        <span class="section-label-sm">Finding</span>
+        <h2>Progression of Activities Across Grades</h2>
+      </div>
+    </div>
+
+    <div class="review-grid">
+      <div class="col-card">
+        <div class="col-head strengths">
+          <svg fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg>
+          Strengths
+        </div>
+        <div class="col-items">
+          <div class="col-item"><strong>Difficulty of making:</strong> Clear progression is evident. Grade 2 uses paper and basic processes (cutting, folding, sticking) with limited mechanical complexity; Grade 6 involves fan sprinklers, levitating pencils and electrical circuits with significantly greater complexity.</div>
+        </div>
+      </div>
+      <div class="col-card">
+        <div class="col-head afd">
+          <svg fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z"/></svg>
+          Areas for Development
+        </div>
+        <div class="col-items">
+          <div class="col-item"><strong>Depth of concepts:</strong> Progression in conceptual depth is less explicit. Electricity, for instance, uses similar circuit ideas across grades. The curriculum could distinguish activities that apply an existing concept in new ways from those that introduce a new concept within a broad topic.</div>
+        </div>
+      </div>
+    </div>
+
+    <p style="font-size:.82rem;color:var(--light);text-transform:uppercase;letter-spacing:.1em;font-weight:700;margin-bottom:12px;">Suggested mapping for progression based on concepts</p>
+    <div class="prog-table-wrap">
+      <table class="prog-table">
+        <thead>
+          <tr>
+            <th>Concept</th>
+            <th class="grade-cell">Grade 2</th>
+            <th class="grade-cell">Grade 3</th>
+            <th class="grade-cell">Grade 4</th>
+            <th class="grade-cell">Grade 5</th>
+            <th class="grade-cell">Grade 6</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Sound</td>
+            <td class="grade-cell">Experience of producing sound</td>
+            <td class="grade-cell">Vibration</td>
+            <td class="grade-cell">Sound frequency</td>
+            <td class="grade-cell">Transmission</td>
+            <td class="grade-cell">Sound as waves</td>
+          </tr>
+          <tr>
+            <td>Electricity</td>
+            <td class="grade-cell">Makes things work; needs batteries</td>
+            <td class="grade-cell">Circuit, path to flow</td>
+            <td class="grade-cell">Materials that conduct</td>
+            <td class="grade-cell">Direction of current</td>
+            <td class="grade-cell">What is electricity</td>
+          </tr>
+          <tr>
+            <td>Magnetism</td>
+            <td class="grade-cell">Magnets attract iron</td>
+            <td class="grade-cell">Attraction / repulsion</td>
+            <td class="grade-cell">Magnetic poles</td>
+            <td class="grade-cell">Poles (new application)</td>
+            <td class="grade-cell">Magnetism and electricity</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Section 3: Pedagogy -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">3</div>
+      <div>
+        <span class="section-label-sm">Finding</span>
+        <h2>Makers Pedagogy</h2>
+      </div>
+    </div>
+
+    <div class="review-grid">
+      <div class="col-card">
+        <div class="col-head strengths">
+          <svg fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg>
+          Strengths
+        </div>
+        <div class="col-items">
+          <div class="col-item"><strong>Preparation &amp; execution:</strong> All necessary materials are present and ready; instructions are precise and clear; difficult and time-consuming steps are pre-done by facilitators; activities complete within 45 minutes.</div>
+          <div class="col-item"><strong>Engagement:</strong> Students are enthusiastic and visibly engaged once the end product works.</div>
+          <div class="col-item"><strong>Connections:</strong> Concepts and real-life examples allow students to see beyond their immediate activity.</div>
+        </div>
+      </div>
+      <div class="col-card">
+        <div class="col-head afd">
+          <svg fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z"/></svg>
+          Areas for Development
+        </div>
+        <div class="col-items">
+          <div class="col-item"><strong>Exploration &amp; problem-solving:</strong> Prescriptive instructions remove opportunities to make mistakes, encounter problems and find solutions — reducing use of thinking skills, creativity and problem-solving. They also restrict science and maths learning (e.g. when a pre-made fan is provided, the geometric relationship between a rectangular paper and a circle need not be explored).</div>
+          <div class="col-item"><strong>Conceptual reflection:</strong> Little time remains to investigate concepts in depth, as most of the 45 minutes goes to making.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Recommendations -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num" style="background: var(--teal);">→</div>
+      <div>
+        <span class="section-label-sm">Next Steps</span>
+        <h2>Recommendations</h2>
+      </div>
+    </div>
+
+    <div class="rec-list">
+      <div class="rec-card">
+        <div class="rec-num">1</div>
+        <div class="rec-body">
+          <div class="rec-title">Create a Makers curriculum framework / guiding document</div>
+          <div class="rec-desc">A guiding document defining the programme's goals and objectives, and the intended role of making activities in developing students' knowledge and skills — in particular, how disciplinary understanding is expected to develop through making. The framework becomes the basis for selection of activities, progression and the facilitation methods followed.</div>
+        </div>
+      </div>
+      <div class="rec-card">
+        <div class="rec-num">2</div>
+        <div class="rec-body">
+          <div class="rec-title">Map all activities across grades</div>
+          <div class="rec-desc">A single reviewable format giving an overview of activities within each grade and topic, and their progression across grades. The formats shared with this review can serve as a starting point.</div>
+        </div>
+      </div>
+      <div class="rec-card">
+        <div class="rec-num">3</div>
+        <div class="rec-body">
+          <div class="rec-title">Rework the Makers pedagogy to make exploration and design choices intentional</div>
+          <div class="rec-desc">Students need genuine scope for thinking and problem-solving within each activity rather than merely following instructions — a defining feature of Makers activities. Choices can be opened up around different materials used, their dimensions, figuring out specific steps, higher challenges within an activity, or specific problems to solve within it. Refer to the detailed report for examples.</div>
+        </div>
+      </div>
+      <div class="rec-card">
+        <div class="rec-num">4</div>
+        <div class="rec-body">
+          <div class="rec-title">Make the operational changes required for the new pedagogy</div>
+          <div class="rec-desc">Including changes to time, space and resources. Allowing exploration brings real challenges: more planning, more time per activity, more complex classroom management, and less assurance of a finished product in a single session. This requires a <strong>careful balance of operational and learning demands</strong> of the activities.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <span>Fountainhead School Research</span> &nbsp;·&nbsp; All publications are for internal and academic reference
+  <a href="index.html">← All Reports</a>
+</footer>

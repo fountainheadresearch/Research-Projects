@@ -16,6 +16,10 @@
     --blue-light: #e8f0fb;
     --coral:       #c9463a;
     --coral-light: #fdecea;
+    --purple:       #7c4dc4;
+    --purple-light: #f1ebfa;
+    --green:        #2e8b57;
+    --green-light:  #e6f5ed;
     --text:       #1e2535;
     --muted:      #5e6a82;
     --light:      #8c96aa;
@@ -132,6 +136,10 @@
   .card:hover.blue { border-color: rgba(45,95,166,.3); }
   .card:hover.amber { border-color: rgba(217,138,26,.3); }
   .card:hover.coral { border-color: rgba(201,70,58,.3); }
+  .card.purple::before { background: var(--purple); }
+  .card.green::before  { background: var(--green); }
+  .card:hover.purple { border-color: rgba(124,77,196,.3); }
+  .card:hover.green  { border-color: rgba(46,139,87,.3); }
 
   /* icon */
   .card-icon {
@@ -142,7 +150,9 @@
   .card.teal .card-icon { background: var(--teal-light); }
   .card.blue .card-icon { background: var(--blue-light); }
   .card.amber .card-icon { background: #fdf3e3; }
-  .card.coral .card-icon { background: var(--coral-light); }
+  .card.coral .card-icon  { background: var(--coral-light); }
+  .card.purple .card-icon { background: var(--purple-light); }
+  .card.green .card-icon  { background: var(--green-light); }
 
   /* body */
   .card-body { flex: 1; min-width: 0; }
@@ -153,7 +163,9 @@
   .card.teal .card-type { color: var(--teal); }
   .card.blue .card-type { color: var(--blue); }
   .card.amber .card-type { color: #d98a1a; }
-  .card.coral .card-type { color: var(--coral); }
+  .card.coral .card-type  { color: var(--coral); }
+  .card.purple .card-type { color: var(--purple); }
+  .card.green .card-type  { color: var(--green); }
 
   .card-title {
     font-family: 'Playfair Display', Georgia, serif;
@@ -176,7 +188,9 @@
   .card.teal:hover .card-arrow { background: var(--teal); border-color: var(--teal); }
   .card.blue:hover  .card-arrow { background: var(--blue);  border-color: var(--blue); }
   .card.amber:hover .card-arrow { background: #d98a1a; border-color: #d98a1a; }
-  .card.coral:hover .card-arrow { background: var(--coral); border-color: var(--coral); }
+  .card.coral:hover .card-arrow  { background: var(--coral);  border-color: var(--coral); }
+  .card.purple:hover .card-arrow { background: var(--purple); border-color: var(--purple); }
+  .card.green:hover .card-arrow  { background: var(--green);  border-color: var(--green); }
   .card:hover .card-arrow svg { stroke: #fff; }
 
   /* ── FOOTER ── */
@@ -246,6 +260,30 @@
         <div class="card-type">Parent Summary</div>
         <div class="card-title">How Do MLC Students Compare on a Global Learning Test?</div>
         <div class="card-desc">A simple, easy-to-read summary of the PISA comparison between MLC and MYP students — written in plain language for parents, without technical or statistical detail.</div>
+      </div>
+      <div class="card-arrow">
+        <svg fill="none" viewBox="0 0 24 24" stroke-width="2" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg>
+      </div>
+    </a>
+
+    <a class="card green" href="Makers_Review_Summary.html">
+      <div class="card-icon">🛠️</div>
+      <div class="card-body">
+        <div class="card-type">Curriculum Review</div>
+        <div class="card-title">A Review of the PYP Makers Lab Curriculum</div>
+        <div class="card-desc">A review of the Makers Lab programme (Grades 2–6) examining how well it represents all STEAM strands, how activities progress across grades, and whether its pedagogy genuinely supports learning through making — with recommendations for strengthening the curriculum framework and opening up real exploration for students.</div>
+      </div>
+      <div class="card-arrow">
+        <svg fill="none" viewBox="0 0 24 24" stroke-width="2" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg>
+      </div>
+    </a>
+
+    <a class="card purple" href="https://sites.google.com/fountainheadschools.org/fscampusesdesign/common/curiosity-centre-learnings" target="_blank" rel="noopener noreferrer">
+      <div class="card-icon">🔍</div>
+      <div class="card-body">
+        <div class="card-type">Research Report</div>
+        <div class="card-title">Report on the Learning Commons at FSK</div>
+        <div class="card-desc">A study of the Curiosity Centre's evolution from a Grade 7 space into the school's most-requested teaching space — used for everything from station-based learning and presentations to performance and quiet reflection. The report examines where this Learning Commons design succeeded in serving such varied use, and where it fell short.</div>
       </div>
       <div class="card-arrow">
         <svg fill="none" viewBox="0 0 24 24" stroke-width="2" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg>
