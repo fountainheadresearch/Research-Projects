@@ -1,0 +1,71 @@
+<title>Whole School Research</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Whole school research at Fountainhead School. Cross-programme studies spanning multiple year groups and initiatives. Coming soon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --accent:#4a5568; --accent-light:#eef1f6;
+    --navy:#1b2a4a; --text:#1e2535; --muted:#5e6a82; --light:#8c96aa;
+    --bg:#f7f8fc; --surface:#ffffff; --border:#e2e6ef;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --accent:#94a3b8; --accent-light:#1e2535;
+      --navy:#d0d9ee; --text:#e8ecf5; --muted:#9ba8be; --light:#6d7a92;
+      --bg:#111827; --surface:#1a2235; --border:#2a3550; color-scheme:dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --accent:#94a3b8; --accent-light:#1e2535;
+    --navy:#d0d9ee; --text:#e8ecf5; --muted:#9ba8be; --light:#6d7a92;
+    --bg:#111827; --surface:#1a2235; --border:#2a3550; color-scheme:dark;
+  }
+  *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'Inter','Segoe UI',Arial,sans-serif; background:var(--bg); color:var(--text); min-height:100vh; display:flex; flex-direction:column; -webkit-font-smoothing:antialiased; padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px)); padding-block:0; }
+  header { background:linear-gradient(135deg,#0f1d36 0%,#1b2a4a 55%,#223358 100%); color:#fff; position:relative; overflow:hidden; margin-left:calc(-1 * max(16px,env(safe-area-inset-left,0px))); margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px))); padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px)); }
+  header::before { content:''; position:absolute; top:-120px; right:-120px; width:360px; height:360px; border-radius:50%; border:1.5px solid rgba(255,255,255,.05); pointer-events:none; }
+  .header-inner { max-width:860px; margin:0 auto; padding:48px 0 44px; position:relative; z-index:2; }
+  .back-link { display:inline-flex; align-items:center; gap:6px; font-size:11px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:rgba(255,255,255,.45); text-decoration:none; margin-bottom:20px; transition:color .2s; }
+  .back-link:hover { color:#94a3b8; }
+  .back-link svg { width:14px; height:14px; }
+  .prog-tag { display:inline-flex; align-items:center; gap:7px; font-size:11px; font-weight:600; letter-spacing:.13em; text-transform:uppercase; color:#94a3b8; border:1px solid rgba(148,163,184,.4); padding:4px 13px; border-radius:3px; margin-bottom:18px; }
+  .prog-tag::before { content:''; width:6px; height:6px; border-radius:50%; background:#94a3b8; flex-shrink:0; }
+  header h1 { font-family:'Playfair Display',Georgia,serif; font-size:clamp(1.5rem,3.5vw,2.1rem); font-weight:700; line-height:1.25; color:#fff; margin-bottom:10px; }
+  header p  { font-size:.9rem; color:rgba(255,255,255,.55); max-width:500px; line-height:1.7; }
+  .header-bar { height:4px; background:linear-gradient(90deg,#4a5568 0%,#94a3b8 55%,transparent 100%); margin-left:calc(-1 * max(16px,env(safe-area-inset-left,0px))); margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px))); }
+  main { flex:1; max-width:860px; margin:0 auto; width:100%; padding-block:48px 64px; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; }
+  .empty-icon { font-size:52px; margin-bottom:20px; opacity:.5; }
+  .empty-title { font-family:'Playfair Display',Georgia,serif; font-size:1.4rem; font-weight:600; color:var(--navy); margin-bottom:10px; }
+  .empty-text { font-size:.9rem; color:var(--muted); line-height:1.7; max-width:400px; }
+  .back-btn { margin-top:32px; display:inline-flex; align-items:center; gap:8px; font-size:.85rem; font-weight:600; color:var(--accent); text-decoration:none; border:1px solid var(--border); padding:10px 20px; border-radius:8px; transition:border-color .2s, background .2s; }
+  .back-btn:hover { background:var(--accent-light); border-color:var(--accent); }
+  .back-btn svg { width:14px; height:14px; }
+  footer { background:var(--navy); color:rgba(255,255,255,.38); text-align:center; font-size:12px; padding:22px 40px; letter-spacing:.04em; margin-left:calc(-1 * max(16px,env(safe-area-inset-left,0px))); margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px))); }
+  footer span { color:rgba(255,255,255,.6); }
+</style>
+
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="back-link">
+      <svg fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"/></svg>
+      All Research
+    </a>
+    <div class="prog-tag">Whole School</div>
+    <h1>Whole School Research</h1>
+    <p>Cross-programme studies spanning multiple year groups and school-wide initiatives at Fountainhead School.</p>
+  </div>
+  <div class="header-bar"></div>
+</header>
+
+<main>
+  <div class="empty-icon">🏫</div>
+  <div class="empty-title">Coming Soon</div>
+  <div class="empty-text">Whole-school research publications will appear here when available. Check back as the research programme grows.</div>
+  <a href="index.html" class="back-btn">
+    <svg fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"/></svg>
+    Back to All Research
+  </a>
+</main>
+
+<footer><span>Fountainhead School Research</span> &nbsp;·&nbsp; All publications are for internal and academic reference</footer>

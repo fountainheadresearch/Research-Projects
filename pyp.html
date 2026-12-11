@@ -1,0 +1,122 @@
+<title>PYP Research</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Primary Years Programme research at Fountainhead School. Reports on the PYP Makers Lab curriculum review and Singapore Mathematics implementation study for Grade 1.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --accent:#2e8b57; --accent-light:#e6f5ed;
+    --green2:#1e7a48; --green2-light:#d4edda;
+    --teal:#1e9e8a; --teal-light:#e6f7f5;
+    --navy:#1b2a4a; --text:#1e2535; --muted:#5e6a82; --light:#8c96aa;
+    --bg:#f7f8fc; --surface:#ffffff; --border:#e2e6ef;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --accent:#4dba80; --accent-light:#0e2318; --green2:#3dab6a; --green2-light:#0a1f12;
+      --teal:#3dbfaa; --teal-light:#0d2e2a;
+      --navy:#d0d9ee; --text:#e8ecf5; --muted:#9ba8be; --light:#6d7a92;
+      --bg:#111827; --surface:#1a2235; --border:#2a3550; color-scheme:dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --accent:#4dba80; --accent-light:#0e2318; --green2:#3dab6a; --green2-light:#0a1f12;
+    --teal:#3dbfaa; --teal-light:#0d2e2a;
+    --navy:#d0d9ee; --text:#e8ecf5; --muted:#9ba8be; --light:#6d7a92;
+    --bg:#111827; --surface:#1a2235; --border:#2a3550; color-scheme:dark;
+  }
+  *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'Inter','Segoe UI',Arial,sans-serif; background:var(--bg); color:var(--text); min-height:100vh; display:flex; flex-direction:column; -webkit-font-smoothing:antialiased; padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px)); padding-block:0; }
+  header { background:linear-gradient(135deg,#0f1d36 0%,#1b2a4a 55%,#223358 100%); color:#fff; position:relative; overflow:hidden; margin-left:calc(-1 * max(16px,env(safe-area-inset-left,0px))); margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px))); padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px)); }
+  header::before { content:''; position:absolute; top:-120px; right:-120px; width:360px; height:360px; border-radius:50%; border:1.5px solid rgba(255,255,255,.05); pointer-events:none; }
+  .header-inner { max-width:860px; margin:0 auto; padding:48px 0 44px; position:relative; z-index:2; }
+  .back-link { display:inline-flex; align-items:center; gap:6px; font-size:11px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:rgba(255,255,255,.45); text-decoration:none; margin-bottom:20px; transition:color .2s; }
+  .back-link:hover { color:#4dba80; }
+  .back-link svg { width:14px; height:14px; }
+  .prog-tag { display:inline-flex; align-items:center; gap:7px; font-size:11px; font-weight:600; letter-spacing:.13em; text-transform:uppercase; color:#4dba80; border:1px solid rgba(77,186,128,.4); padding:4px 13px; border-radius:3px; margin-bottom:18px; }
+  .prog-tag::before { content:''; width:6px; height:6px; border-radius:50%; background:#4dba80; flex-shrink:0; }
+  header h1 { font-family:'Playfair Display',Georgia,serif; font-size:clamp(1.5rem,3.5vw,2.1rem); font-weight:700; line-height:1.25; color:#fff; margin-bottom:10px; }
+  header p  { font-size:.9rem; color:rgba(255,255,255,.55); max-width:500px; line-height:1.7; }
+  .header-bar { height:4px; background:linear-gradient(90deg,#2e8b57 0%,#4dba80 55%,transparent 100%); margin-left:calc(-1 * max(16px,env(safe-area-inset-left,0px))); margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px))); }
+  main { flex:1; max-width:860px; margin:0 auto; width:100%; padding-block:48px 64px; }
+  .section-label { font-size:10.5px; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:var(--accent); margin-bottom:18px; }
+  .cards { display:flex; flex-direction:column; gap:16px; }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:28px 32px; display:flex; align-items:flex-start; gap:22px; text-decoration:none; color:inherit; transition:box-shadow .2s,transform .2s,border-color .2s; position:relative; overflow:hidden; }
+  .card::before { content:''; position:absolute; left:0; top:0; bottom:0; width:3px; border-radius:12px 0 0 12px; opacity:0; transition:opacity .2s; }
+  .card:hover { box-shadow:0 8px 32px rgba(27,42,74,.1); transform:translateY(-2px); }
+  .card:hover::before { opacity:1; }
+  .card.g1::before { background:#2e8b57; } .card:hover.g1 { border-color:rgba(46,139,87,.3); }
+  .card.g2::before { background:#1e7a48; } .card:hover.g2 { border-color:rgba(30,122,72,.3); }
+  .card.g3::before { background:var(--teal);  } .card:hover.g3 { border-color:rgba(30,158,138,.3); }
+  .card-icon { width:50px; height:50px; border-radius:10px; display:flex; align-items:center; justify-content:center; flex-shrink:0; font-size:21px; }
+  .card.g1 .card-icon { background:var(--accent-light); }
+  .card.g2 .card-icon { background:var(--green2-light); }
+  .card.g3 .card-icon { background:var(--teal-light); }
+  .card-body { flex:1; min-width:0; }
+  .card-type { font-size:10px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; margin-bottom:5px; }
+  .card.g1 .card-type { color:#2e8b57; }
+  .card.g2 .card-type { color:#1e7a48; }
+  .card.g3 .card-type { color:var(--teal); }
+  .card-title { font-family:'Playfair Display',Georgia,serif; font-size:1.15rem; font-weight:600; color:var(--navy); margin-bottom:7px; line-height:1.35; }
+  .card-desc  { font-size:.88rem; color:var(--muted); line-height:1.65; }
+  .card-arrow { width:34px; height:34px; border-radius:50%; border:1px solid var(--border); display:flex; align-items:center; justify-content:center; flex-shrink:0; margin-top:4px; transition:background .2s,border-color .2s; }
+  .card-arrow svg { width:15px; height:15px; stroke:var(--light); transition:stroke .2s; }
+  .card.g1:hover .card-arrow { background:#2e8b57; border-color:#2e8b57; }
+  .card.g2:hover .card-arrow { background:#1e7a48; border-color:#1e7a48; }
+  .card.g3:hover .card-arrow { background:var(--teal); border-color:var(--teal); }
+  .card:hover .card-arrow svg { stroke:#fff; }
+  footer { background:var(--navy); color:rgba(255,255,255,.38); text-align:center; font-size:12px; padding:22px 40px; letter-spacing:.04em; margin-left:calc(-1 * max(16px,env(safe-area-inset-left,0px))); margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px))); }
+  footer span { color:rgba(255,255,255,.6); }
+</style>
+
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="back-link">
+      <svg fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"/></svg>
+      All Research
+    </a>
+    <div class="prog-tag">Primary Years Programme</div>
+    <h1>PYP Research</h1>
+    <p>Studies on the PYP Makers Lab curriculum and the longitudinal Singapore Mathematics implementation study comparing SM and PYP approaches in Grade 1.</p>
+  </div>
+  <div class="header-bar"></div>
+</header>
+
+<main>
+  <div class="section-label">Publications · 3 Reports</div>
+  <div class="cards">
+
+    <a class="card g1" href="Makers_Review_Summary.html">
+      <div class="card-icon">🛠️</div>
+      <div class="card-body">
+        <div class="card-type">Curriculum Review · Summary</div>
+        <div class="card-title">A Review of the PYP Makers Lab Curriculum</div>
+        <div class="card-desc">An overview of the Makers Lab review (Grades 2–6) examining STEAM representation, activity progression across grades, and whether the pedagogy genuinely supports learning through making. Includes four key recommendations.</div>
+      </div>
+      <div class="card-arrow"><svg fill="none" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg></div>
+    </a>
+
+    <a class="card g2" href="Makers_Lab_Full_Review.html">
+      <div class="card-icon">📋</div>
+      <div class="card-body">
+        <div class="card-type">Curriculum Review · Full Report</div>
+        <div class="card-title">PYP Makers Lab Curriculum Review: Full Report</div>
+        <div class="card-desc">The detailed curriculum review report covering methodology, in-depth analysis of STEAM strand representation, concept progression across grades, pedagogy observations, and a full annexure of activity-level design recommendations.</div>
+      </div>
+      <div class="card-arrow"><svg fill="none" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg></div>
+    </a>
+
+    <a class="card g3" href="Singapore_Maths_Term1.html">
+      <div class="card-icon">🔢</div>
+      <div class="card-body">
+        <div class="card-type">Research Report · Term 1</div>
+        <div class="card-title">Singapore Math Impact Study: Grade 1 Term 1 Common Assessment</div>
+        <div class="card-desc">First report in a longitudinal study comparing Grade 1 students following Singapore Mathematics at FSM with those following the PYP mathematics curriculum at FSK — analysing performance across number, addition, and word problem topics.</div>
+      </div>
+      <div class="card-arrow"><svg fill="none" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg></div>
+    </a>
+
+  </div>
+</main>
+
+<footer><span>Fountainhead School Research</span> &nbsp;·&nbsp; All publications are for internal and academic reference</footer>

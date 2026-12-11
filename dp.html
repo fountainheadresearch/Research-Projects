@@ -1,0 +1,87 @@
+<title>DP Research</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Diploma Programme research at Fountainhead School. Report on the DP wing infrastructure redesign — student and teacher perceptions of lighting, seating, glass partitions, and how the new spaces support study and collaboration.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --accent:#2d5fa6; --accent-light:#e8f0fb;
+    --navy:#1b2a4a; --text:#1e2535; --muted:#5e6a82; --light:#8c96aa;
+    --bg:#f7f8fc; --surface:#ffffff; --border:#e2e6ef;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --accent:#6b9de8; --accent-light:#0d1e38;
+      --navy:#d0d9ee; --text:#e8ecf5; --muted:#9ba8be; --light:#6d7a92;
+      --bg:#111827; --surface:#1a2235; --border:#2a3550; color-scheme:dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --accent:#6b9de8; --accent-light:#0d1e38;
+    --navy:#d0d9ee; --text:#e8ecf5; --muted:#9ba8be; --light:#6d7a92;
+    --bg:#111827; --surface:#1a2235; --border:#2a3550; color-scheme:dark;
+  }
+  *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'Inter','Segoe UI',Arial,sans-serif; background:var(--bg); color:var(--text); min-height:100vh; display:flex; flex-direction:column; -webkit-font-smoothing:antialiased; padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px)); padding-block:0; }
+  header { background:linear-gradient(135deg,#0f1d36 0%,#1b2a4a 55%,#223358 100%); color:#fff; position:relative; overflow:hidden; margin-left:calc(-1 * max(16px,env(safe-area-inset-left,0px))); margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px))); padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px)); }
+  header::before { content:''; position:absolute; top:-120px; right:-120px; width:360px; height:360px; border-radius:50%; border:1.5px solid rgba(255,255,255,.05); pointer-events:none; }
+  .header-inner { max-width:860px; margin:0 auto; padding:48px 0 44px; position:relative; z-index:2; }
+  .back-link { display:inline-flex; align-items:center; gap:6px; font-size:11px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:rgba(255,255,255,.45); text-decoration:none; margin-bottom:20px; transition:color .2s; }
+  .back-link:hover { color:#6b9de8; }
+  .back-link svg { width:14px; height:14px; }
+  .prog-tag { display:inline-flex; align-items:center; gap:7px; font-size:11px; font-weight:600; letter-spacing:.13em; text-transform:uppercase; color:#6b9de8; border:1px solid rgba(107,157,232,.4); padding:4px 13px; border-radius:3px; margin-bottom:18px; }
+  .prog-tag::before { content:''; width:6px; height:6px; border-radius:50%; background:#6b9de8; flex-shrink:0; }
+  header h1 { font-family:'Playfair Display',Georgia,serif; font-size:clamp(1.5rem,3.5vw,2.1rem); font-weight:700; line-height:1.25; color:#fff; margin-bottom:10px; }
+  header p  { font-size:.9rem; color:rgba(255,255,255,.55); max-width:500px; line-height:1.7; }
+  .header-bar { height:4px; background:linear-gradient(90deg,#2d5fa6 0%,#6b9de8 55%,transparent 100%); margin-left:calc(-1 * max(16px,env(safe-area-inset-left,0px))); margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px))); }
+  main { flex:1; max-width:860px; margin:0 auto; width:100%; padding-block:48px 64px; }
+  .section-label { font-size:10.5px; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:var(--accent); margin-bottom:18px; }
+  .cards { display:flex; flex-direction:column; gap:16px; }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:28px 32px; display:flex; align-items:flex-start; gap:22px; text-decoration:none; color:inherit; transition:box-shadow .2s,transform .2s,border-color .2s; position:relative; overflow:hidden; }
+  .card::before { content:''; position:absolute; left:0; top:0; bottom:0; width:3px; border-radius:12px 0 0 12px; background:var(--accent); opacity:0; transition:opacity .2s; }
+  .card:hover { box-shadow:0 8px 32px rgba(27,42,74,.1); transform:translateY(-2px); border-color:rgba(45,95,166,.3); }
+  .card:hover::before { opacity:1; }
+  .card-icon { width:50px; height:50px; border-radius:10px; display:flex; align-items:center; justify-content:center; flex-shrink:0; font-size:21px; background:var(--accent-light); }
+  .card-body { flex:1; min-width:0; }
+  .card-type { font-size:10px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--accent); margin-bottom:5px; }
+  .card-title { font-family:'Playfair Display',Georgia,serif; font-size:1.15rem; font-weight:600; color:var(--navy); margin-bottom:7px; line-height:1.35; }
+  .card-desc  { font-size:.88rem; color:var(--muted); line-height:1.65; }
+  .card-arrow { width:34px; height:34px; border-radius:50%; border:1px solid var(--border); display:flex; align-items:center; justify-content:center; flex-shrink:0; margin-top:4px; transition:background .2s,border-color .2s; }
+  .card-arrow svg { width:15px; height:15px; stroke:var(--light); transition:stroke .2s; }
+  .card:hover .card-arrow { background:var(--accent); border-color:var(--accent); }
+  .card:hover .card-arrow svg { stroke:#fff; }
+  footer { background:var(--navy); color:rgba(255,255,255,.38); text-align:center; font-size:12px; padding:22px 40px; letter-spacing:.04em; margin-left:calc(-1 * max(16px,env(safe-area-inset-left,0px))); margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px))); }
+  footer span { color:rgba(255,255,255,.6); }
+</style>
+
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="back-link">
+      <svg fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"/></svg>
+      All Research
+    </a>
+    <div class="prog-tag">Diploma Programme</div>
+    <h1>DP Research</h1>
+    <p>Research on the Diploma Programme learning environment — including a study of student and teacher perceptions following the 2022–23 renovation of the DP wing.</p>
+  </div>
+  <div class="header-bar"></div>
+</header>
+
+<main>
+  <div class="section-label">Publications · 1 Report</div>
+  <div class="cards">
+
+    <a class="card" href="DP_Wing_Research.html">
+      <div class="card-icon">🏛️</div>
+      <div class="card-body">
+        <div class="card-type">Research Summary</div>
+        <div class="card-title">Infrastructure Development in the DP Wing: Insights from Students and Teachers</div>
+        <div class="card-desc">A study of how 268 students and 33 DP teachers perceive the redesigned DP wing — covering ratings on lighting, aesthetics, seating and open vs. closed classrooms, with detailed feedback on glass partitions, furniture, and the balance between collaboration and focus.</div>
+      </div>
+      <div class="card-arrow"><svg fill="none" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg></div>
+    </a>
+
+  </div>
+</main>
+
+<footer><span>Fountainhead School Research</span> &nbsp;·&nbsp; All publications are for internal and academic reference</footer>

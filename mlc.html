@@ -1,0 +1,137 @@
+<title>MLC Research</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Maverick Learning Centre research publications at Fountainhead School. Reports on MLC's project-based learning model, PISA comparative study, student performance analysis, and parent-facing summaries.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --accent: #1e9e8a; --accent-light: #e6f7f5;
+    --blue: #2d5fa6; --blue-light: #e8f0fb;
+    --amber: #d98a1a; --amber-light: #fdf3e3;
+    --coral: #c9463a; --coral-light: #fdecea;
+    --navy: #1b2a4a; --text: #1e2535; --muted: #5e6a82; --light: #8c96aa;
+    --bg: #f7f8fc; --surface: #ffffff; --border: #e2e6ef;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --accent:#3dbfaa; --accent-light:#0d2e2a; --blue:#6b9de8; --blue-light:#0d1e38;
+      --amber:#e8a030; --amber-light:#221508; --coral:#e06b62; --coral-light:#2e0f0d;
+      --navy:#d0d9ee; --text:#e8ecf5; --muted:#9ba8be; --light:#6d7a92;
+      --bg:#111827; --surface:#1a2235; --border:#2a3550; color-scheme:dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --accent:#3dbfaa; --accent-light:#0d2e2a; --blue:#6b9de8; --blue-light:#0d1e38;
+    --amber:#e8a030; --amber-light:#221508; --coral:#e06b62; --coral-light:#2e0f0d;
+    --navy:#d0d9ee; --text:#e8ecf5; --muted:#9ba8be; --light:#6d7a92;
+    --bg:#111827; --surface:#1a2235; --border:#2a3550; color-scheme:dark;
+  }
+  *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'Inter','Segoe UI',Arial,sans-serif; background:var(--bg); color:var(--text); min-height:100vh; display:flex; flex-direction:column; -webkit-font-smoothing:antialiased; padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px)); padding-block:0; }
+  header { background:linear-gradient(135deg,#0f1d36 0%,#1b2a4a 55%,#223358 100%); color:#fff; position:relative; overflow:hidden; margin-left:calc(-1 * max(16px,env(safe-area-inset-left,0px))); margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px))); padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px)); }
+  header::before { content:''; position:absolute; top:-120px; right:-120px; width:360px; height:360px; border-radius:50%; border:1.5px solid rgba(255,255,255,.05); pointer-events:none; }
+  .header-inner { max-width:860px; margin:0 auto; padding:48px 0 44px; position:relative; z-index:2; }
+  .back-link { display:inline-flex; align-items:center; gap:6px; font-size:11px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:rgba(255,255,255,.45); text-decoration:none; margin-bottom:20px; transition:color .2s; }
+  .back-link:hover { color:var(--accent); }
+  .back-link svg { width:14px; height:14px; }
+  .prog-tag { display:inline-flex; align-items:center; gap:7px; font-size:11px; font-weight:600; letter-spacing:.13em; text-transform:uppercase; color:var(--accent); border:1px solid rgba(30,158,138,.4); padding:4px 13px; border-radius:3px; margin-bottom:18px; }
+  .prog-tag::before { content:''; width:6px; height:6px; border-radius:50%; background:var(--accent); flex-shrink:0; }
+  header h1 { font-family:'Playfair Display',Georgia,serif; font-size:clamp(1.5rem,3.5vw,2.1rem); font-weight:700; line-height:1.25; color:#fff; margin-bottom:10px; }
+  header p  { font-size:.9rem; color:rgba(255,255,255,.55); max-width:500px; line-height:1.7; }
+  .header-bar { height:4px; background:linear-gradient(90deg,#1e9e8a 0%,#1bbfaa 55%,transparent 100%); margin-left:calc(-1 * max(16px,env(safe-area-inset-left,0px))); margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px))); }
+  main { flex:1; max-width:860px; margin:0 auto; width:100%; padding-block:48px 64px; }
+  .section-label { font-size:10.5px; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:var(--accent); margin-bottom:18px; }
+  .cards { display:flex; flex-direction:column; gap:16px; }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:28px 32px; display:flex; align-items:flex-start; gap:22px; text-decoration:none; color:inherit; transition:box-shadow .2s,transform .2s,border-color .2s; position:relative; overflow:hidden; }
+  .card::before { content:''; position:absolute; left:0; top:0; bottom:0; width:3px; border-radius:12px 0 0 12px; opacity:0; transition:opacity .2s; }
+  .card:hover { box-shadow:0 8px 32px rgba(27,42,74,.1); transform:translateY(-2px); }
+  .card:hover::before { opacity:1; }
+  .card.teal::before  { background:var(--accent); } .card:hover.teal  { border-color:rgba(30,158,138,.3); }
+  .card.blue::before  { background:var(--blue);   } .card:hover.blue  { border-color:rgba(45,95,166,.3); }
+  .card.amber::before { background:var(--amber);  } .card:hover.amber { border-color:rgba(217,138,26,.3); }
+  .card.coral::before { background:var(--coral);  } .card:hover.coral { border-color:rgba(201,70,58,.3); }
+  .card-icon { width:50px; height:50px; border-radius:10px; display:flex; align-items:center; justify-content:center; flex-shrink:0; font-size:21px; }
+  .card.teal  .card-icon { background:var(--accent-light); }
+  .card.blue  .card-icon { background:var(--blue-light); }
+  .card.amber .card-icon { background:var(--amber-light); }
+  .card.coral .card-icon { background:var(--coral-light); }
+  .card-body { flex:1; min-width:0; }
+  .card-type { font-size:10px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; margin-bottom:5px; }
+  .card.teal  .card-type { color:var(--accent); }
+  .card.blue  .card-type { color:var(--blue); }
+  .card.amber .card-type { color:var(--amber); }
+  .card.coral .card-type { color:var(--coral); }
+  .card-title { font-family:'Playfair Display',Georgia,serif; font-size:1.15rem; font-weight:600; color:var(--navy); margin-bottom:7px; line-height:1.35; }
+  .card-desc  { font-size:.88rem; color:var(--muted); line-height:1.65; }
+  .card-arrow { width:34px; height:34px; border-radius:50%; border:1px solid var(--border); display:flex; align-items:center; justify-content:center; flex-shrink:0; margin-top:4px; transition:background .2s,border-color .2s; }
+  .card-arrow svg { width:15px; height:15px; stroke:var(--light); transition:stroke .2s; }
+  .card.teal:hover  .card-arrow { background:var(--accent); border-color:var(--accent); }
+  .card.blue:hover  .card-arrow { background:var(--blue);   border-color:var(--blue); }
+  .card.amber:hover .card-arrow { background:var(--amber);  border-color:var(--amber); }
+  .card.coral:hover .card-arrow { background:var(--coral);  border-color:var(--coral); }
+  .card:hover .card-arrow svg { stroke:#fff; }
+  footer { background:var(--navy); color:rgba(255,255,255,.38); text-align:center; font-size:12px; padding:22px 40px; letter-spacing:.04em; margin-left:calc(-1 * max(16px,env(safe-area-inset-left,0px))); margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px))); }
+  footer span { color:rgba(255,255,255,.6); }
+</style>
+
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="back-link">
+      <svg fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"/></svg>
+      All Research
+    </a>
+    <div class="prog-tag">Maverick Learning Centre</div>
+    <h1>MLC Research</h1>
+    <p>Publications on MLC's project-based learning model and its impact on student outcomes, including a comparative study using international PISA-based assessments.</p>
+  </div>
+  <div class="header-bar"></div>
+</header>
+
+<main>
+  <div class="section-label">Publications · 4 Reports</div>
+  <div class="cards">
+
+    <a class="card teal" href="MLC_article.html">
+      <div class="card-icon">📖</div>
+      <div class="card-body">
+        <div class="card-type">Article</div>
+        <div class="card-title">What is MLC? Education Through Project-Based Learning</div>
+        <div class="card-desc">An introduction to the Maverick Learning Centre — what it is, its educational philosophy, and how project-based learning shapes the way students engage with knowledge and real-world challenges.</div>
+      </div>
+      <div class="card-arrow"><svg fill="none" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg></div>
+    </a>
+
+    <a class="card blue" href="PISA_Research_Report.html">
+      <div class="card-icon">📊</div>
+      <div class="card-body">
+        <div class="card-type">Research Report</div>
+        <div class="card-title">Application of Knowledge in Real-World Contexts: A Comparative Analysis of MLC and MYP Students in PISA Tests</div>
+        <div class="card-desc">A quantitative study comparing how MLC and MYP students within Fountainhead School perform on PISA-based assessments across Mathematics, Science, and English — evaluating their ability to apply knowledge to real-life situations.</div>
+      </div>
+      <div class="card-arrow"><svg fill="none" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg></div>
+    </a>
+
+    <a class="card amber" href="PISA_Insights.html">
+      <div class="card-icon">💡</div>
+      <div class="card-body">
+        <div class="card-type">Summary</div>
+        <div class="card-title">PISA Report: Key Insights at a Glance</div>
+        <div class="card-desc">A summary of the key insights from the PISA comparative research report — highlighting the main findings on MLC and MYP student performance across Mathematics, Science, and English.</div>
+      </div>
+      <div class="card-arrow"><svg fill="none" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg></div>
+    </a>
+
+    <a class="card coral" href="PISA_Parent_Summary.html">
+      <div class="card-icon">👪</div>
+      <div class="card-body">
+        <div class="card-type">Parent Summary</div>
+        <div class="card-title">How Do MLC Students Compare on a Global Learning Test?</div>
+        <div class="card-desc">A simple, easy-to-read summary of the PISA comparison between MLC and MYP students — written in plain language for parents, without technical or statistical detail.</div>
+      </div>
+      <div class="card-arrow"><svg fill="none" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg></div>
+    </a>
+
+  </div>
+</main>
+
+<footer><span>Fountainhead School Research</span> &nbsp;·&nbsp; All publications are for internal and academic reference</footer>
