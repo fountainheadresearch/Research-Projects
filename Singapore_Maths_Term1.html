@@ -1,0 +1,310 @@
+<title>Singapore Math Impact Study — Term 1</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Singapore Mathematics impact study at Fountainhead School. Grade 1 Term 1 common assessment comparing Singapore Math at FSM with PYP mathematics at FSK. Longitudinal study on number, addition, and word problem performance.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --teal:#1e9e8a; --teal-light:#e6f7f5;
+    --green:#2e8b57; --green-light:#e6f5ed;
+    --navy:#1b2a4a; --text:#1e2535; --muted:#5e6a82; --light:#8c96aa;
+    --bg:#f7f8fc; --surface:#ffffff; --border:#e2e6ef;
+    --tag-bg:#eef1f8;
+    --good:#2e7d32; --good-light:#e8f5e9;
+    --warn:#c47a1a; --warn-light:#fff3e0;
+    --info:#1565c0; --info-light:#e3f2fd;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --teal:#3dbfaa; --teal-light:#0d2e2a; --green:#4dba80; --green-light:#0e2318;
+      --navy:#d0d9ee; --text:#e8ecf5; --muted:#9ba8be; --light:#6d7a92;
+      --bg:#111827; --surface:#1a2235; --border:#2a3550; --tag-bg:#1f2d44;
+      --good:#66bb6a; --good-light:#0a2010; --warn:#e8a030; --warn-light:#221508; --info:#64b5f6; --info-light:#0d1e38;
+      color-scheme:dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --teal:#3dbfaa; --teal-light:#0d2e2a; --green:#4dba80; --green-light:#0e2318;
+    --navy:#d0d9ee; --text:#e8ecf5; --muted:#9ba8be; --light:#6d7a92;
+    --bg:#111827; --surface:#1a2235; --border:#2a3550; --tag-bg:#1f2d44;
+    --good:#66bb6a; --good-light:#0a2010; --warn:#e8a030; --warn-light:#221508; --info:#64b5f6; --info-light:#0d1e38;
+    color-scheme:dark;
+  }
+  *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'Inter','Segoe UI',Arial,sans-serif; background:var(--bg); color:var(--text); min-height:100vh; display:flex; flex-direction:column; -webkit-font-smoothing:antialiased; padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px)); padding-block:0; }
+  header { background:linear-gradient(135deg,#0f1d36 0%,#1b2a4a 55%,#223358 100%); color:#fff; position:relative; overflow:hidden; margin-left:calc(-1 * max(16px,env(safe-area-inset-left,0px))); margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px))); padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px)); }
+  header::before { content:''; position:absolute; top:-120px; right:-120px; width:380px; height:380px; border-radius:50%; border:1.5px solid rgba(255,255,255,.05); pointer-events:none; }
+  .header-inner { max-width:820px; margin:0 auto; padding:52px 0 46px; position:relative; z-index:2; }
+  .back-link { display:inline-flex; align-items:center; gap:6px; font-size:11px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:rgba(255,255,255,.45); text-decoration:none; margin-bottom:20px; transition:color .2s; }
+  .back-link:hover { color:var(--teal); }
+  .back-link svg { width:14px; height:14px; }
+  .school-tag { display:inline-flex; align-items:center; gap:7px; font-size:11px; font-weight:600; letter-spacing:.13em; text-transform:uppercase; color:var(--teal); border:1px solid rgba(30,158,138,.4); padding:4px 13px; border-radius:3px; margin-bottom:18px; }
+  .school-tag::before { content:''; width:6px; height:6px; border-radius:50%; background:var(--teal); flex-shrink:0; }
+  header h1 { font-family:'Playfair Display',Georgia,serif; font-size:clamp(1.5rem,3.5vw,2rem); font-weight:700; line-height:1.25; color:#fff; margin-bottom:12px; }
+  .header-meta { display:flex; flex-wrap:wrap; gap:12px; margin-top:18px; }
+  .meta-chip { font-size:11px; font-weight:500; letter-spacing:.06em; color:rgba(255,255,255,.5); background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.1); padding:4px 12px; border-radius:20px; }
+  .header-bar { height:4px; background:linear-gradient(90deg,#2e8b57 0%,#4dba80 55%,transparent 100%); margin-left:calc(-1 * max(16px,env(safe-area-inset-left,0px))); margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px))); }
+  main { flex:1; max-width:820px; margin:0 auto; width:100%; padding-block:52px 72px; }
+
+  /* KEY FINDINGS BANNER */
+  .findings-banner { background:var(--surface); border:1px solid var(--border); border-left:3px solid var(--teal); border-radius:10px; padding:28px 32px; margin-bottom:52px; }
+  .findings-banner h2 { font-size:10.5px; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:var(--teal); margin-bottom:16px; }
+  .campus-table { width:100%; border-collapse:collapse; font-size:.88rem; }
+  .campus-table th { font-size:10px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--light); padding:0 0 10px 0; text-align:left; border-bottom:1px solid var(--border); }
+  .campus-table td { padding:12px 0; border-bottom:1px solid var(--border); vertical-align:top; }
+  .campus-table tr:last-child td { border-bottom:none; }
+  .campus-name { font-weight:600; color:var(--text); }
+  .campus-sub  { font-size:.8rem; color:var(--light); margin-top:2px; }
+  .chip-list { display:flex; flex-wrap:wrap; gap:6px; }
+  .chip { font-size:.78rem; padding:3px 10px; border-radius:20px; font-weight:500; }
+  .chip.good { background:var(--good-light); color:var(--good); }
+  .chip.warn { background:var(--warn-light); color:var(--warn); }
+
+  /* SECTIONS */
+  .section { margin-bottom:52px; }
+  .section-header { display:flex; align-items:center; gap:14px; margin-bottom:22px; padding-bottom:12px; border-bottom:1px solid var(--border); }
+  .section-num { width:30px; height:30px; border-radius:50%; background:var(--navy); color:#fff; font-size:12px; font-weight:700; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+  .section-label-sm { font-size:10px; font-weight:700; letter-spacing:.15em; text-transform:uppercase; color:var(--teal); display:block; margin-bottom:2px; }
+  .section h2 { font-family:'Playfair Display',Georgia,serif; font-size:1.2rem; font-weight:600; color:var(--navy); line-height:1.3; }
+  p.body { font-size:.9rem; color:var(--muted); line-height:1.75; margin-bottom:16px; }
+  p.body strong { color:var(--text); }
+
+  /* 2-col grid */
+  .two-col { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:20px; }
+  @media (max-width:580px) { .two-col { grid-template-columns:1fr; } }
+  .info-card { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:20px 22px; }
+  .info-card h3 { font-size:10px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--teal); margin-bottom:10px; }
+  .info-card p { font-size:.86rem; color:var(--muted); line-height:1.65; }
+  .info-card p strong { color:var(--text); }
+
+  /* topic table */
+  .topic-wrap { overflow-x:auto; border-radius:10px; border:1px solid var(--border); margin-bottom:20px; }
+  .topic-table { width:100%; border-collapse:collapse; font-size:.82rem; min-width:520px; }
+  .topic-table th { background:var(--navy); color:rgba(255,255,255,.85); font-size:10px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; padding:10px 14px; text-align:left; }
+  .topic-table td { padding:10px 14px; border-bottom:1px solid var(--border); color:var(--muted); line-height:1.5; }
+  .topic-table tr:last-child td { border-bottom:none; }
+  .topic-table td:first-child { font-weight:600; color:var(--text); }
+  .topic-table tr:nth-child(even) td { background:var(--tag-bg); }
+  .badge { display:inline-block; font-size:.75rem; font-weight:600; padding:2px 8px; border-radius:12px; }
+  .badge.strong { background:var(--good-light); color:var(--good); }
+  .badge.lower  { background:var(--warn-light); color:var(--warn); }
+  .badge.both   { background:var(--info-light); color:var(--info); }
+
+  /* implications */
+  .impl-list { display:flex; flex-direction:column; gap:14px; }
+  .impl-item { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:20px 24px; display:flex; gap:16px; }
+  .impl-dot { width:10px; height:10px; border-radius:50%; background:var(--teal); flex-shrink:0; margin-top:6px; }
+  .impl-body h3 { font-size:.92rem; font-weight:600; color:var(--navy); margin-bottom:5px; }
+  .impl-body p { font-size:.86rem; color:var(--muted); line-height:1.65; }
+  .impl-body p strong { color:var(--text); }
+
+  /* appendix */
+  .appendix-wrap { overflow-x:auto; border-radius:10px; border:1px solid var(--border); }
+  .appendix-table { width:100%; border-collapse:collapse; font-size:.8rem; min-width:460px; }
+  .appendix-table th { background:var(--tag-bg); color:var(--muted); font-size:9.5px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; padding:9px 12px; text-align:left; border-bottom:1px solid var(--border); }
+  .appendix-table td { padding:8px 12px; border-bottom:1px solid var(--border); color:var(--muted); font-variant-numeric:tabular-nums; }
+  .appendix-table tr:last-child td { border-bottom:none; }
+  .appendix-table td:first-child { color:var(--text); }
+  .appendix-table tr:nth-child(even) td { background:var(--tag-bg); }
+
+  footer { background:var(--navy); color:rgba(255,255,255,.38); text-align:center; font-size:12px; padding:22px 40px; letter-spacing:.04em; margin-left:calc(-1 * max(16px,env(safe-area-inset-left,0px))); margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px))); }
+  footer span { color:rgba(255,255,255,.6); }
+  footer a { color:var(--teal); text-decoration:none; margin-left:12px; }
+</style>
+
+<header>
+  <div class="header-inner">
+    <a href="pyp.html" class="back-link">
+      <svg fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"/></svg>
+      PYP Research
+    </a>
+    <div class="school-tag">Fountainhead School · PYP · Grade 1</div>
+    <h1>Singapore Math Impact Study: Grade 1 Term 1 Common Assessment</h1>
+    <div class="header-meta">
+      <span class="meta-chip">Research Report</span>
+      <span class="meta-chip">Longitudinal Study</span>
+      <span class="meta-chip">Term 1 · 2026–27</span>
+      <span class="meta-chip">FSM vs FSK</span>
+    </div>
+  </div>
+  <div class="header-bar"></div>
+</header>
+
+<main>
+
+  <!-- Background -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">1</div>
+      <div>
+        <span class="section-label-sm">Context</span>
+        <h2>Background and Research Questions</h2>
+      </div>
+    </div>
+    <p class="body">In 2026–27, Fountainhead School introduced <strong>Singapore Mathematics (SM)</strong> in Grade 1 at Fountainhead School, Malgama (FSM), while Fountainhead School, Kunkni (FSK) continues to follow its existing mathematics curriculum within the IB PYP framework. This research is a longitudinal comparative study designed to follow both cohorts over several years.</p>
+    <p class="body">Singapore Math is known for its structured progression of concepts, emphasis on conceptual understanding and mastery, and the <strong>Concrete–Pictorial–Abstract (CPA)</strong> method. Singapore's students have consistently ranked among the top performers in TIMSS and PISA international assessments.</p>
+    <div class="two-col">
+      <div class="info-card">
+        <h3>Research Question 1</h3>
+        <p>How does the overall mathematics performance of Grade 1 students following the SM programme at FSM compare with those following the PYP mathematics curriculum at FSK?</p>
+      </div>
+      <div class="info-card">
+        <h3>Research Question 2</h3>
+        <p>How does student performance vary across different mathematical topics, and what are the relative strengths and areas for improvement at each campus?</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Methodology -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">2</div>
+      <div>
+        <span class="section-label-sm">Design</span>
+        <h2>Methodology</h2>
+      </div>
+    </div>
+    <p class="body">The study compares one Grade 1 section at FSM (Prithvi) with two Grade 1 sections at FSK (Peace and Harmony). All three sections participated in a <strong>common baseline assessment</strong> at the start of 2026–27. The Mann–Whitney U test confirmed no statistically significant difference in baseline performance between FSM and any FSK section (p &gt; 0.05).</p>
+    <p class="body">Peace and Harmony were selected as comparison sections based on the closest match in <strong>mean scores and standard deviations</strong>. Two FSK sections were chosen to reduce reliance on a single section's results. A common assessment was administered at the end of Term 1 (October 2026) covering 23 questions across 50 marks.</p>
+  </div>
+
+  <!-- Key Findings -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">3</div>
+      <div>
+        <span class="section-label-sm">Results</span>
+        <h2>Key Findings at a Glance</h2>
+      </div>
+    </div>
+    <div class="findings-banner" style="margin-bottom:24px;">
+      <h2>Campus-Level Performance Summary</h2>
+      <table class="campus-table">
+        <thead><tr><th>Campus</th><th>Strong Areas</th><th>Areas for Improvement</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><span class="campus-name">FSM (Prithvi)</span></td>
+            <td><div class="chip-list"><span class="chip good">Number bonds</span><span class="chip good">2-digit addition</span><span class="chip good">Ordinal numbers</span><span class="chip good">Comparing numbers</span></div></td>
+            <td><div class="chip-list"><span class="chip warn">Predecessor &amp; successor</span></div></td>
+          </tr>
+          <tr>
+            <td><span class="campus-name">FSK (Peace &amp; Harmony)</span></td>
+            <td><div class="chip-list"><span class="chip good">Number writing to 20</span><span class="chip good">Predecessor &amp; successor</span><span class="chip good">Direct addition</span></div></td>
+            <td><div class="chip-list"><span class="chip warn">Missing-number sums</span><span class="chip warn">Ordinal numbers</span><span class="chip warn">Comparing numbers</span></div></td>
+          </tr>
+          <tr>
+            <td><span class="campus-name">Common (both campuses)</span><div class="campus-sub">Areas for development</div></td>
+            <td colspan="2"><div class="chip-list"><span class="chip warn">Commutative property of addition</span><span class="chip warn">Word problem interpretation</span></div></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="topic-wrap">
+      <table class="topic-table">
+        <thead><tr><th>Topic Area</th><th>FSM Performance</th><th>FSK Performance</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr><td>Number writing (to 20)</td><td><span class="badge both">Similar</span></td><td><span class="badge strong">Strong</span></td><td>Both sections performed well</td></tr>
+          <tr><td>Predecessor &amp; successor</td><td><span class="badge lower">Lower</span></td><td><span class="badge strong">Strong</span></td><td>Identified improvement area for FSM</td></tr>
+          <tr><td>Missing numbers / skip counting</td><td><span class="badge both">Comparable</span></td><td><span class="badge both">Comparable</span></td><td>Similar results across campuses</td></tr>
+          <tr><td>Ordinal numbers</td><td><span class="badge strong">Strong</span></td><td><span class="badge lower">Lower</span></td><td>FSM showed advantage</td></tr>
+          <tr><td>Comparing numbers</td><td><span class="badge strong">Strong</span></td><td><span class="badge lower">Lower</span></td><td>FSM showed advantage</td></tr>
+          <tr><td>Addition (incl. missing-number sums)</td><td><span class="badge strong">Strong</span></td><td><span class="badge lower">Lower</span></td><td>FSM strong on □ + 3 = 10 format</td></tr>
+          <tr><td>Number bonds</td><td><span class="badge strong">Strong</span></td><td><span class="badge both">Moderate</span></td><td>FSM showed advantage; part-whole thinking</td></tr>
+          <tr><td>Commutative property</td><td><span class="badge lower">Developing</span></td><td><span class="badge lower">Developing</span></td><td>Both campuses show gap</td></tr>
+          <tr><td>Word problems</td><td><span class="badge both">Moderate</span></td><td><span class="badge both">Moderate</span></td><td>Both struggle with multi-info problems</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Limitations -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">4</div>
+      <div>
+        <span class="section-label-sm">Caveats</span>
+        <h2>Limitations</h2>
+      </div>
+    </div>
+    <p class="body">These findings should be read with three limitations in mind. <strong>Multiple factors influence performance</strong> — teacher, class dynamics, home support, and class size all play a part (FSM Grade 1 is split into two classes each with two teachers; FSK sections have one teacher each). The study cannot currently isolate curriculum effect from these other factors.</p>
+    <p class="body"><strong>Students' question comprehension</strong> is a factor at this age; teachers helped clarify questions in simple language, but the degree of support may have varied. And <strong>one term is a short time</strong> to judge a new curriculum — these results are an early indication, to be confirmed as the longitudinal study continues.</p>
+  </div>
+
+  <!-- Implications -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">5</div>
+      <div>
+        <span class="section-label-sm">Next Steps</span>
+        <h2>Implications for Teaching</h2>
+      </div>
+    </div>
+    <div class="impl-list">
+      <div class="impl-item">
+        <div class="impl-dot"></div>
+        <div class="impl-body">
+          <h3>Build part-whole thinking</h3>
+          <p>FSM's strong results in number bonds and missing-number sums suggest the value of developing part-whole thinking. <strong>FSK teachers</strong> may find it useful to incorporate more number bond activities that help students explore how numbers can be composed and decomposed.</p>
+        </div>
+      </div>
+      <div class="impl-item">
+        <div class="impl-dot"></div>
+        <div class="impl-body">
+          <h3>Make the commutative property visible</h3>
+          <p>Students at both campuses are still learning that the order of numbers doesn't change the sum. Concrete and pictorial activities — turning a domino around, flipping a cube train — make this visible. Reading "=" as "is the same as" helps students see equations as balanced, not as an instruction to calculate.</p>
+        </div>
+      </div>
+      <div class="impl-item">
+        <div class="impl-dot"></div>
+        <div class="impl-body">
+          <h3>Develop flexibility in interpreting questions</h3>
+          <p>Students should recognise and apply concepts <strong>regardless of question wording or format</strong>. Use varied vocabulary, question formats (□ + 3 = 10, 6 + □ = 9), and real-life contexts. For word problems, emphasise understanding the situation before identifying a strategy.</p>
+        </div>
+      </div>
+      <div class="impl-item">
+        <div class="impl-dot"></div>
+        <div class="impl-body">
+          <h3>Balance pace and depth</h3>
+          <p>Although FSK students had progressed to three-digit addition, their lower performance in addition sums raises a question about the balance between curriculum progression and <strong>mastery of foundational concepts</strong>. Further investigation into the optimal depth and pacing of concepts is recommended.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Appendix -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num" style="font-size:11px;">A</div>
+      <div>
+        <span class="section-label-sm">Reference</span>
+        <h2>Assessment Topics and Marks</h2>
+      </div>
+    </div>
+    <div class="appendix-wrap">
+      <table class="appendix-table">
+        <thead><tr><th>Topic</th><th>Questions</th><th>Marks</th></tr></thead>
+        <tbody>
+          <tr><td>Number writing till 20</td><td>Q1–Q2</td><td>2</td></tr>
+          <tr><td>Predecessor and successor</td><td>Q3</td><td>2</td></tr>
+          <tr><td>Missing numbers</td><td>Q4</td><td>4</td></tr>
+          <tr><td>Skip counting by ones and twos</td><td>Q5</td><td>4</td></tr>
+          <tr><td>Ascending and descending order</td><td>Q6</td><td>4</td></tr>
+          <tr><td>Ordinal number names (1st–10th)</td><td>Q7–Q8</td><td>6</td></tr>
+          <tr><td>Comparing numbers</td><td>Q9–Q11</td><td>5</td></tr>
+          <tr><td>Addition till 20 (equation format)</td><td>Q12</td><td>6</td></tr>
+          <tr><td>Number bonds</td><td>Q13–Q14</td><td>5</td></tr>
+          <tr><td>Addition facts (commutative property, adding by 0)</td><td>Q15–Q18</td><td>4</td></tr>
+          <tr><td>Addition word problems</td><td>Q19–Q23</td><td>8</td></tr>
+          <tr><td><strong>Total</strong></td><td></td><td><strong>50</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <span>Fountainhead School Research</span> &nbsp;·&nbsp; All publications are for internal and academic reference
+  <a href="pyp.html">← PYP Research</a>
+</footer>
