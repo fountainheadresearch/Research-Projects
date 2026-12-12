@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Review of the PYP Makers Lab Curriculum: Detailed report | Fountainhead School Research</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Fountainhead School PYP Makers Lab curriculum review, Grades 2-6. STEAM representation, progression of activities, makers pedagogy, agency by design, recommendations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy:#1b2a4a; --teal:#1e9e8a; --teal-light:#e6f7f5;
+    --blue:#2d5fa6; --blue-light:#e8f0fb;
+    --green:#2e8b57; --green-light:#e6f5ed;
+    --purple:#7c4dc4; --purple-light:#f1ebfa;
+    --amber:#c47a1a; --amber-light:#fdf3e3;
+    --red:#b8323a; --red-light:#fbeaeb;
+    --slate:#4a5568; --slate-light:#eef1f6;
+    --text:#1e2535; --muted:#5e6a82; --light:#8c96aa;
+    --bg:#f7f8fc; --surface:#ffffff; --border:#e2e6ef;
+    --accent: var(--green); --accent-light: var(--green-light);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --navy:#d0d9ee; --teal:#3dbfaa; --teal-light:#0d2e2a;
+      --blue:#6b9de8; --blue-light:#0d1e38;
+      --green:#4dba80; --green-light:#0e2318;
+      --purple:#b48de8; --purple-light:#1e1030;
+      --amber:#e8a030; --amber-light:#221508;
+      --red:#e2646b; --red-light:#2a1013;
+      --slate:#94a3b8; --slate-light:#1e2535;
+      --text:#e8ecf5; --muted:#9ba8be; --light:#6d7a92;
+      --bg:#111827; --surface:#1a2235; --border:#2a3550;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --navy:#d0d9ee; --teal:#3dbfaa; --teal-light:#0d2e2a;
+    --blue:#6b9de8; --blue-light:#0d1e38;
+    --green:#4dba80; --green-light:#0e2318;
+    --purple:#b48de8; --purple-light:#1e1030;
+    --amber:#e8a030; --amber-light:#221508;
+    --red:#e2646b; --red-light:#2a1013;
+    --slate:#94a3b8; --slate-light:#1e2535;
+    --text:#e8ecf5; --muted:#9ba8be; --light:#6d7a92;
+    --bg:#111827; --surface:#1a2235; --border:#2a3550;
+    color-scheme: dark;
+  }
+  *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body {
+    font-family:'Inter','Segoe UI',Arial,sans-serif;
+    background:var(--bg); color:var(--text);
+    min-height:100vh; display:flex; flex-direction:column;
+    -webkit-font-smoothing:antialiased;
+    padding-left:max(16px, env(safe-area-inset-left,0px));
+    padding-right:max(16px, env(safe-area-inset-right,0px));
+  }
+
+  /* HEADER */
+  header {
+    background:linear-gradient(135deg,#0f1d36 0%,#1b2a4a 55%,#223358 100%);
+    color:#fff; position:relative; overflow:hidden;
+    margin-left:calc(-1 * max(16px, env(safe-area-inset-left,0px)));
+    margin-right:calc(-1 * max(16px, env(safe-area-inset-right,0px)));
+    padding-left:max(16px, env(safe-area-inset-left,0px));
+    padding-right:max(16px, env(safe-area-inset-right,0px));
+  }
+  header::before { content:''; position:absolute; top:-140px; right:-140px; width:420px; height:420px; border-radius:50%; border:1.5px solid rgba(255,255,255,.05); pointer-events:none; }
+  header::after  { content:''; position:absolute; bottom:-80px; left:40px; width:280px; height:280px; border-radius:50%; border:1px solid rgba(255,255,255,.04); pointer-events:none; }
+  .header-inner { max-width:860px; margin:0 auto; padding:40px 0 52px; position:relative; z-index:2; }
+  .crumbs { font-size:12.5px; color:rgba(255,255,255,.55); margin-bottom:34px; display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+  .crumbs a { color:rgba(255,255,255,.75); text-decoration:none; }
+  .crumbs a:hover { color:#fff; text-decoration:underline; }
+  .school-tag {
+    display:inline-flex; align-items:center; gap:7px;
+    font-size:11px; font-weight:600; letter-spacing:.13em; text-transform:uppercase;
+    color:#4dba80; border:1px solid rgba(77,186,128,.45);
+    padding:4px 13px; border-radius:3px; margin-bottom:22px;
+  }
+  .school-tag::before { content:''; width:6px; height:6px; border-radius:50%; background:#4dba80; flex-shrink:0; }
+  header h1 { font-family:'Playfair Display',Georgia,serif; font-size:clamp(1.8rem,4.2vw,2.6rem); font-weight:700; line-height:1.22; color:#fff; margin-bottom:16px; max-width:720px; }
+  header .lede { font-size:1rem; color:rgba(255,255,255,.68); max-width:620px; line-height:1.7; }
+  .meta-row { display:flex; flex-wrap:wrap; gap:10px 28px; margin-top:28px; font-size:13px; color:rgba(255,255,255,.6); }
+  .meta-row b { color:#fff; font-weight:500; display:block; font-size:13.5px; margin-top:2px; }
+  .meta-row .k { font-size:10px; letter-spacing:.12em; text-transform:uppercase; font-weight:600; }
+  .header-bar {
+    height:4px; background:linear-gradient(90deg,#2e8b57 0%,#4dba80 55%,transparent 100%);
+    margin-left:calc(-1 * max(16px, env(safe-area-inset-left,0px)));
+    margin-right:calc(-1 * max(16px, env(safe-area-inset-right,0px)));
+  }
+
+  /* LAYOUT */
+  main { flex:1; max-width:860px; margin:0 auto; width:100%; padding-block:48px 80px; }
+  .toc {
+    background:var(--surface); border:1px solid var(--border); border-radius:14px;
+    padding:22px 28px; margin-bottom:48px;
+  }
+  .toc-title { font-size:10.5px; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:var(--accent); margin-bottom:12px; }
+  .toc ol { list-style:none; display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:6px 24px; counter-reset:t; }
+  .toc li { counter-increment:t; font-size:.9rem; }
+  .toc li::before { content:counter(t,decimal-leading-zero); color:var(--light); font-variant-numeric:tabular-nums; font-size:.78rem; margin-right:10px; }
+  .toc a { color:var(--text); text-decoration:none; }
+  .toc a:hover { color:var(--accent); }
+
+  section { margin-bottom:56px; scroll-margin-top:24px; }
+  .section-label { font-size:10.5px; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:var(--accent); margin-bottom:10px; }
+  h2 { font-family:'Playfair Display',Georgia,serif; font-size:clamp(1.45rem,3vw,1.8rem); font-weight:700; color:var(--navy); line-height:1.3; margin-bottom:18px; }
+  h3 { font-family:'Playfair Display',Georgia,serif; font-size:1.22rem; font-weight:600; color:var(--navy); margin:34px 0 12px; line-height:1.35; }
+  h4 { font-size:.95rem; font-weight:600; color:var(--navy); margin:22px 0 8px; }
+  p { font-size:1rem; line-height:1.78; color:var(--text); margin-bottom:16px; max-width:72ch; }
+  p.muted { color:var(--muted); }
+  strong { font-weight:600; }
+  ul.list, ol.list { margin:0 0 18px 0; padding-left:22px; max-width:70ch; }
+  ul.list li, ol.list li { line-height:1.7; margin-bottom:8px; }
+  ul.list li::marker { color:var(--accent); }
+  ol.list li::marker { color:var(--accent); font-weight:700; }
+  a { color:var(--accent); }
+  sup a { text-decoration:none; font-weight:600; font-size:.75em; }
+
+  .card {
+    background:var(--surface); border:1px solid var(--border); border-radius:14px;
+    padding:28px 30px; margin:24px 0;
+  }
+  .callout {
+    background:var(--accent-light); border-left:4px solid var(--accent);
+    border-radius:0 12px 12px 0; padding:20px 24px; margin:24px 0;
+  }
+  .callout p:last-child { margin-bottom:0; }
+  .callout .k { font-size:10.5px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin-bottom:8px; }
+  .callout p.q { font-family:'Playfair Display',Georgia,serif; font-size:1.2rem; line-height:1.55; color:var(--navy); }
+
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:14px; margin:26px 0; }
+  .stat { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 20px; }
+  .stat .num { font-size:1.9rem; font-weight:700; color:var(--navy); font-variant-numeric:tabular-nums; line-height:1; }
+  .stat .lbl { font-size:12.5px; color:var(--muted); margin-top:8px; line-height:1.45; }
+
+  .grid-2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:16px; margin:22px 0; }
+  .grid-2 > .card { margin:0; }
+  .pill { display:inline-block; font-size:11px; font-weight:600; letter-spacing:.06em; padding:3px 10px; border-radius:20px; background:var(--accent-light); color:var(--accent); margin-bottom:10px; }
+  .pill.warn { background:var(--amber-light); color:var(--amber); }
+  .mini h4 { margin-top:0; }
+  .mini p { font-size:.93rem; margin-bottom:0; color:var(--muted); line-height:1.68; }
+
+  blockquote {
+    border-left:3px solid var(--accent); padding:4px 0 4px 20px; margin:20px 0;
+    font-family:'Playfair Display',Georgia,serif; font-style:italic; font-size:1.08rem; line-height:1.65; color:var(--navy); max-width:66ch;
+  }
+  blockquote cite { display:block; font-family:'Inter',sans-serif; font-style:normal; font-size:.8rem; color:var(--muted); margin-top:8px; }
+
+  /* FIGURES */
+  figure { margin:28px 0; }
+  figure.chart { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:22px 22px 16px; }
+  figcaption { font-size:.84rem; color:var(--muted); margin-top:12px; line-height:1.55; }
+  figcaption b { color:var(--text); font-weight:600; }
+  .chart svg { width:100%; height:auto; display:block; overflow:visible; }
+  .chart .scroll { overflow-x:auto; }
+  .chart .scroll svg.wide { min-width:540px; }
+  .chart svg.h { max-width:620px; }
+  .grid-3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; margin:22px 0; }
+  .grid-3 > .card { margin:0; }
+  .chart text { font-family:'Inter','Segoe UI',Arial,sans-serif; fill:var(--muted); }
+  .chart .val { fill:var(--text); font-weight:600; }
+  .chart .grid { stroke:var(--border); stroke-width:1; }
+  .legend { display:flex; flex-wrap:wrap; gap:6px 18px; font-size:12.5px; color:var(--muted); margin-bottom:12px; }
+  .legend span { display:inline-flex; align-items:center; gap:7px; }
+  .legend i { width:11px; height:11px; border-radius:3px; display:inline-block; }
+
+  .photo { border-radius:14px; overflow:hidden; border:1px solid var(--border); background:var(--surface); }
+  .photo img { width:100%; display:block; height:auto; }
+  .gallery { display:grid; grid-template-columns:repeat(auto-fill,minmax(122px,1fr)); gap:12px; margin:20px 0 8px; }
+  .gallery figure { margin:0; background:var(--surface); border:1px solid var(--border); border-radius:12px; overflow:hidden; }
+  .gallery img { width:100%; aspect-ratio:1/1; object-fit:cover; display:block; }
+  .gallery figcaption { margin:0; padding:8px 10px; font-size:12px; color:var(--text); font-weight:500; }
+  .gallery figcaption small { display:block; color:var(--muted); font-weight:400; font-variant-numeric:tabular-nums; margin-top:2px; }
+  .wide-gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; margin:24px 0; }
+  .wide-gallery img { width:100%; aspect-ratio:4/3; object-fit:cover; display:block; border-radius:12px; border:1px solid var(--border); }
+
+  /* TABLES */
+  .table-wrap { overflow-x:auto; margin:22px 0; border:1px solid var(--border); border-radius:12px; background:var(--surface); }
+  table { border-collapse:collapse; width:100%; font-size:.9rem; min-width:560px; }
+  th, td { text-align:left; padding:12px 14px; border-bottom:1px solid var(--border); vertical-align:top; line-height:1.55; }
+  th { font-size:11px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); background:var(--slate-light); }
+  tr:last-child td { border-bottom:0; }
+  td:first-child { font-weight:600; color:var(--navy); }
+  .table-title { font-size:.84rem; color:var(--muted); font-style:italic; margin-top:22px; }
+
+  .refs { font-size:.88rem; color:var(--muted); padding-left:22px; }
+  .refs li { margin-bottom:12px; line-height:1.6; word-break:break-word; }
+  .back { display:inline-flex; align-items:center; gap:8px; margin-top:8px; font-size:.9rem; font-weight:500; text-decoration:none; color:var(--accent); border:1px solid var(--border); background:var(--surface); padding:10px 18px; border-radius:30px; }
+  .back:hover { border-color:var(--accent); }
+
+  footer {
+    background:var(--navy); color:rgba(255,255,255,.38);
+    text-align:center; font-size:12px; padding:24px 40px; letter-spacing:.04em;
+    margin-left:calc(-1 * max(16px, env(safe-area-inset-left,0px)));
+    margin-right:calc(-1 * max(16px, env(safe-area-inset-right,0px)));
+  }
+  footer span { color:rgba(255,255,255,.6); }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) footer { background:#0b1120; } }
+  :root[data-theme="dark"] footer { background:#0b1120; }
+
+  @media (max-width:600px) {
+    .card { padding:22px 20px; }
+    figure.chart { padding:16px 12px 12px; }
+    p { font-size:.97rem; }
+  }
+  @media print {
+    header { background:#1b2a4a !important; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    .toc, .back { display:none; }
+    section { break-inside:avoid-page; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <nav class="crumbs"><a href="index.html">Research Home</a><span>›</span><a href="pyp.html">Primary Years Programme</a><span>›</span><span>Makers Lab Review: Detailed report</span></nav>
+    <div class="school-tag">Primary Years Programme · Curriculum Review</div>
+    <h1>A Review of the PYP Makers Lab Curriculum: Detailed report</h1>
+    <p class="lede">A detailed look at how the Grades 2–6 Makers curriculum represents STEAM, how activities progress across grades, and how pedagogy shapes what students learn through making.</p>
+    <div class="meta-row"><div><span class="k">Programme</span><b>PYP · Grades 2–6</b></div><div><span class="k">Team</span><b>Fountainhead Research Team</b></div><div><span class="k">Report type</span><b>Curriculum Review</b></div></div>
+  </div>
+  <div class="header-bar"></div>
+</header>
+<main>
+
+<nav class="toc"><div class="toc-title">In this report</div><ol><li><a href="#intro">Introduction</a></li><li><a href="#method">Methodology</a></li><li><a href="#steam">Representation of STEAM</a></li><li><a href="#progression">Progression of activities</a></li><li><a href="#pedagogy">Makers pedagogy</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#recommendations">Recommendations</a></li><li><a href="#annexure">Annexure</a></li><li><a href="#bibliography">Bibliography</a></li></ol></nav>
+
+<section id="intro">
+  <div class="section-label">Introduction</div>
+  <h2>About the Makers Lab</h2>
+  <p>Makers has been gaining popularity around the world, with many schools adopting it in the belief that making and makerspaces promote hands-on learning, foster twenty-first century skills, democratise digital fabrication tools and technologies, and build interdisciplinary connections to science, technology, engineering and mathematics.<sup><a href="#bibliography">1</a></sup></p>
+  <p>Fountainhead School runs a Makers Lab for students in PYP Grades 2–6. It gives students hands-on experience of designing and creating objects using simple, everyday materials, with the aim of developing their understanding and application of the different strands of STEAM through making.</p>
+  <div class="stats">
+    <div class="stat"><div class="num">2–6</div><div class="lbl">PYP grades covered</div></div>
+    <div class="stat"><div class="num">12</div><div class="lbl">Sessions per grade each year (6 per semester)</div></div>
+    <div class="stat"><div class="num">45</div><div class="lbl">Minutes per activity, completed in one session</div></div>
+  </div>
+  <p>This report reviews the current Makers curriculum developed by the Makers team. The <strong>goal of this review</strong> is to examine the PYP Makers curriculum for Grades 2–6 across three broad areas:</p>
+  <div class="grid-3">
+    <div class="card mini"><span class="pill">01</span><h4>Representation of STEAM</h4><p>Do the Makers activities represent all strands of STEAM: Science, Technology, Engineering, Arts and Mathematics?</p></div>
+    <div class="card mini"><span class="pill">02</span><h4>Progression across Grades 2–6</h4><p>Is there an appropriate progression of activities across grades in the concepts covered, materials used and difficulty level?</p></div>
+    <div class="card mini"><span class="pill">03</span><h4>Makers pedagogy</h4><p>Does the pedagogy support the intended learning, with opportunities for reflection, problem-solving and connections to underlying concepts? The review looked not only at <em>what</em> students make, but at <em>how learning is facilitated through making</em>.</p></div>
+  </div>
+</section>
+
+<section id="method">
+  <div class="section-label">Methodology</div>
+  <h2>How the review was done</h2>
+  <ul class="list">
+    <li><strong>Review of existing curriculum documents.</strong> Makers curriculum documents, presentations of selected activities and learning outcomes were reviewed to understand the intended learning across Grades 2–6.</li>
+    <li><strong>Curriculum mapping.</strong> The curriculum was mapped against science concepts to examine coverage and progression of concepts and activities, and STEAM integration.</li>
+    <li><strong>Classroom observations.</strong> Makers sessions across Grades 2–6 were observed to understand how the curriculum is implemented in practice, particularly the pedagogy. Observations focused on the nature of instruction and whether it offers <strong>scope for thinking and decision-making</strong>; how reflections are done; and the opportunities for questioning, applying concepts, and connecting the making activity to its intended learning goals.</li>
+  </ul>
+  <div class="callout">
+    <div class="k">Scope of the review</div>
+    <p>The review was conducted against the school’s own stated goals and intended outcomes for the PYP Makers curriculum. It did not benchmark the curriculum against any external Makers curriculum, framework or model. Activities were also not mapped against PYP Units of Inquiry, as previous attempts at such mapping presented challenges in alignment and execution.</p>
+  </div>
+  <p>The review is in two parts. First, it maps the <strong>curriculum</strong> to see how closely the activities align with the strands of STEAM and how they progress. Second, it analyses the <strong>pedagogy</strong>: how activities are facilitated with students.</p>
+</section>
+
+<section id="steam">
+  <div class="section-label">Part 1 · Curriculum</div>
+  <h2>Representation of STEAM</h2>
+
+  <h3>Science</h3>
+  <p>To examine the breadth of science concepts in the curriculum, activities across Grades 2–6 were mapped against specific science topics (see the <a href="https://docs.google.com/spreadsheets/d/1_4b7q2LyRi39NaepPwV-dCsniLRHOCnGpLfXOd-Bo6E/edit?gid=2071546584#gid=2071546584" target="_blank" rel="noopener">curriculum mapping sheet</a>).</p>
+  <p>The mapping shows a <strong>strong representation of physics concepts</strong>, particularly electricity and circuits, magnetism, air/wind and aerodynamics, force and motion, and elastic or stored energy. However, the distribution is uneven: topics such as light, heat and thermal energy have only one activity each. There is <strong>relatively limited representation of biology and life science</strong>; topics such as plants and the human body offer fewer opportunities for learning through making than the physical sciences.</p>
+  <p>Whether the programme should include more activities in under-represented topics needs further consideration, based on expected learning goals, available resources and other operational factors.</p>
+
+  <h3>Technology and Engineering</h3>
+  <p>At the <strong>level of materials and products</strong>, Technology and Engineering are strongly represented in almost every activity. Students work with varied materials, tools and mechanisms to create functional toys such as magnetic toys, sprinklers, shooting toys, electric circuits and paper constructions. They see different ways of joining materials and components, and how these mechanisms help a product work as intended.</p>
+  <p>However, engineering is as much a <strong>process as it is a product</strong>. It involves identifying a problem, making design decisions, testing how well a solution works and modifying the design. In the current curriculum, students are <strong>not required to do this thinking</strong>. They assemble and construct as instructed, but do not design or modify on their own. In effect, the engineering is done for them.</p>
+  <p>How much students engage in engineering thinking therefore depends less on the activity itself and more on how it is facilitated. This is discussed in the pedagogy section.</p>
+
+  <h3>Arts</h3>
+  <p><strong>Arts is embedded across the Makers curriculum</strong> in two ways. Some activities have arts and aesthetics as their primary focus, such as greeting cards, pop-up cards and the decorative mechanical fan. These are categorised separately as <strong>‘Craft Activities’</strong> in the mapping sheet.</p>
+  <p>Opportunities for artistic expression are also <strong>present across most activities, including those focused on science, engineering or technology</strong>. Students make choices about colour, appearance and decoration. For example, in the paper frog activity (based on air pressure), students enjoyed decorating their frogs in their own creative ways. So while not every activity has Arts as an explicit learning focus, the making process gives students room for creativity and aesthetic decisions. This is the kind of genuine integration of Arts within STEM that STEAM education aims for.<sup><a href="#bibliography">2</a></sup></p>
+
+  <h3>Mathematics within making experiences</h3>
+  <p>Mathematical ideas are naturally present in most Makers activities. Measurement, geometry, quantities and proportion are often involved in designing and constructing any object.</p>
+  <p>However, students do not currently engage with this mathematics. Because materials are usually supplied pre-cut to the required shapes and sizes, students can use them directly without measuring, calculating or reasoning mathematically. A greeting card may involve length, geometric shapes and symmetry, but when the shapes are pre-cut and dimensions pre-marked, the student assembles the card without using any of these ideas.</p>
+  <p>The extent to which making becomes an opportunity for mathematical thinking therefore <strong>depends on whether students are given opportunities to measure, calculate and make mathematical decisions</strong>. This is discussed further under pedagogy.</p>
+</section>
+
+<section id="progression">
+  <div class="section-label">Part 1 · Curriculum</div>
+  <h2>Progression of activities</h2>
+  <p>Progression across Grades 2–6 can be considered along two broad parameters:</p>
+  <ul class="list">
+    <li><strong>Difficulty level of making:</strong> the materials used, mechanical complexity, number of steps, and precision required in motor skills.</li>
+    <li><strong>Concepts covered:</strong> the complexity of the concepts introduced through the activities.</li>
+  </ul>
+
+  <h3>Difficulty level</h3>
+  <p>The curriculum <strong>shows a clear progression in the difficulty of making</strong> across grades. Grade 2 activities are generally simpler, using materials like paper and basic processes such as cutting, folding and sticking. Grade 6 activities involve greater mechanical complexity, such as the fan sprinkler, levitating pencil and electrical circuits.</p>
+  <p>In some cases, the actual difficulty of an activity only becomes clear <strong>after it is conducted</strong> with students. For example, the paper bridge activity turned out to be relatively difficult for Grade 4. Such observations are <strong>best captured by facilitators</strong> during implementation and can be treated as ongoing input, rather than something this review can determine.</p>
+
+  <h3>Progression of concepts</h3>
+  <p>The curriculum includes multiple activities within a single broad topic, as shown in the mapping sheet. However, the progression of concepts within these activities is <strong>not yet planned in a structured format</strong>, so it is not readily visible. For instance, electricity has similar circuit-based activities across grades, but the progression within them is less explicit. Sound is introduced explicitly in Grade 4 with several concepts at once: sound as vibration, propagation through air, and frequency. Planning such progression needs separate, deliberate attention.</p>
+  <p>Concept progression can be planned along <strong>two axes</strong>:</p>
+  <div class="grid-2">
+    <div class="card mini"><span class="pill">Axis A</span><h4>Progression within a topic</h4><p>Concepts gradually increase in depth and complexity within the same topic. For example, sound could progress from how it is produced through vibration, to how it propagates, and then to frequency and waves.</p></div>
+    <div class="card mini"><span class="pill">Axis B</span><h4>Progression across topics</h4><p>Not every topic needs to appear at every grade. Some can be introduced early and developed over several years, while others begin later. Force and motion might start in Grade 2 as pushes and pulls, while light, heat or pressure might begin in Grade 4 or 5.</p></div>
+  </div>
+  <p class="table-title">Suggested example of progression within a topic, based on concepts</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Broad concept</th><th>Grade 2</th><th>Grade 3</th><th>Grade 4</th><th>Grade 5</th><th>Grade 6</th></tr></thead>
+    <tbody>
+      <tr><td>Sound</td><td>Experience of producing sound</td><td>Vibration</td><td>Sound frequency</td><td>Transmission</td><td>Sound as waves</td></tr>
+      <tr><td>Electricity</td><td>It makes things work, needs batteries</td><td>Circuit, path to flow</td><td>Materials that conduct electricity</td><td>Direction of the flow of current</td><td>What is electricity</td></tr>
+      <tr><td>Magnetism</td><td>Magnets attract iron</td><td>Attraction / repulsion within magnets</td><td>Magnetic poles</td><td>Magnetic poles (new application)</td><td>Magnetism and electricity</td></tr>
+    </tbody>
+  </table></div>
+  <p>Having <strong>multiple activities for a single concept</strong> is valuable, as it helps a child see how one idea applies in very different contexts. Repetition need not be avoided. The mapping should, however, make clear whether each activity is intended to:</p>
+  <ul class="list">
+    <li>deepen conceptual understanding within a broad topic,</li>
+    <li>introduce a new topic, or</li>
+    <li>apply an existing concept in a different context.</li>
+  </ul>
+  <p>Selecting activities based on the progression of concepts is another area of curriculum design to consider.</p>
+</section>
+
+<section id="pedagogy">
+  <div class="section-label">Part 2 · Pedagogy</div>
+  <h2>Makers pedagogy</h2>
+
+  <h3>Strong preparation and structured execution</h3>
+  <p>Well-planned preparation and <strong>organised execution</strong> are a real strength of the current PYP Makers programme. In every session, all required materials are ready and distributed systematically, and <strong>instructions for each step are precise and clear</strong>. Steps that may be difficult or time-consuming are sometimes completed in advance by the facilitator; for example, paper or sticks may be pre-cut to size, which saves time and helps students finish within the slot.</p>
+  <p>This level of organisation means students can complete the activity within a single 45-minute session. Students were very enthusiastic during making, and especially once they had successfully made the end product. They were excited to show it to friends and the facilitator and to demonstrate that it worked.</p>
+  <p>However, the limited time also directly shapes the nature of the learning experience and how activities are facilitated, as discussed below.</p>
+
+  <h3>Limited scope for exploration and problem-solving</h3>
+  <p>Clear, precise instructions certainly help students complete the activity successfully. But they also make the pedagogy prescriptive, and <strong>don’t give students the freedom to explore and figure things out</strong> for themselves: to make mistakes, face problems, test possibilities and find solutions. This <strong>limits the need to use thinking skills</strong>, problem-solving and creativity, and the scientific thinking that underlies making anything.</p>
+  <div class="grid-2" style="align-items:center">
+    <figure class="photo" style="margin:0;max-width:300px"><img src="data:image/jpeg;base64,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" alt="A handmade pleated paper fan"></figure>
+    <div>
+      <p>Self-exploration, when allowed, also leads naturally to additional <strong>concepts in science and mathematics</strong>. In the paper fan activity, for example, a rectangular paper is folded into a circle. At present, facilitators hand out a pre-folded rectangle of the ‘right’ size.</p>
+      <p style="margin-bottom:0">Letting students experiment with different paper dimensions helps them discover the relationship between the length of the paper and the size of the circle; a circle cannot be made if the rectangle is too short. This opens up ideas like length, diameter and circumference.</p>
+    </div>
+  </div>
+  <p>If the fan is pre-made, students lose the chance to investigate these mathematical relationships. They may produce the intended output, but miss the thinking and conceptual learning that the making process naturally leads to. More examples of design choices and their associated concepts are given in the <a href="#annexure">Annexure</a>.</p>
+  <div class="callout">
+    <div class="k">Finding the balance</div>
+    <p>This does not mean entire activities should be left open for students to discover on their own. <strong>Many steps need explicit instruction</strong> because they involve techniques students are unlikely to figure out independently. The opportunity lies in <strong>deliberately identifying which parts of an activity can be opened up for student thinking and exploration, and what learning we expect to emerge from it.</strong> This becomes an integral part of curriculum planning.</p>
+  </div>
+
+  <h3>Conceptual reflection and discussion</h3>
+  <p>Facilitators generally introduce the key concept behind an activity and share real-life examples of where it applies, helping students see the larger context. This usually takes no more than two to five minutes, with the <strong>majority of the 45-minute session devoted to making</strong>, leaving little time to discuss or reflect on the concept in depth.</p>
+  <p>As a result, the making process may not yet be fully used as a way to build conceptual understanding. Not every activity needs an extended discussion, but this is an area that would benefit from more planning.</p>
+</section>
+
+<section id="conclusion">
+  <div class="section-label">Conclusion</div>
+  <h2>What the review tells us</h2>
+  <p>All strands of STEAM are represented across the Makers programme, though to varying extents.</p>
+  <p><strong>Within science</strong>, some concepts are represented more than others. This variation does not by itself indicate a gap. The right balance depends on the <strong>broader purpose of the programme</strong>. If the main aim is conceptual understanding, concepts may need to be planned more carefully. If the emphasis is on making skills, different ways of applying concepts, or real-life applications, a different distribution may be appropriate. This calls for a clearer <strong>articulation of the broader philosophy and intended purpose of the Makers programme</strong> to guide decisions on activity selection and progression.</p>
+  <p>Secondly, <strong>Engineering, Technology and Mathematics</strong> show up more in the end product than in the making process. Their inclusion depends not only on the activity but on how it is conducted. Giving students opportunities to make decisions, explore possibilities and tackle real problems would represent these strands more fully. Pedagogy is therefore one of the central concerns of this review.</p>
+  <p><strong>Agency by Design (AbD)</strong>, a research initiative by <a href="https://pz.harvard.edu/projects/agency-by-design" target="_blank" rel="noopener">Project Zero, Harvard Graduate School of Education</a>, studies the practices and pedagogy of maker-centred learning in schools. It suggests that the primary benefit of making is developing <strong>‘agency’ and ‘character’</strong> in students, an “I-can-do-it” attitude, with discipline-specific and maker-specific knowledge and skills as secondary outcomes (Clapp et al., 2016). In their words:</p>
+  <blockquote>Having a sense of agency means feeling empowered to make choices about how to act in the world. In the context of maker-centered learning, agency has to do with action-based choices related to making. Agency can be understood as a disposition – seeing oneself as an agent of change within the designed environs of one’s world.<cite>Clapp et al. (2016), Maker-Centered Learning</cite></blockquote>
+  <p>When students make things, completing a successful end product can easily become the main goal for students and facilitators alike. Yet offering design choices is important for developing agency and creating authentic opportunities for thinking and problem-solving. This approach comes with real challenges:</p>
+  <div class="grid-3">
+    <div class="card mini"><span class="pill warn">Planning</span><h4>Additional planning</h4><p>Curriculum developers and facilitators need to decide which parts of an activity offer choice, which problems to include deliberately, and which steps to instruct directly.</p></div>
+    <div class="card mini"><span class="pill warn">Time</span><h4>More time for execution</h4><p>Activities may take significantly longer than the 45-minute slot.</p></div>
+    <div class="card mini"><span class="pill warn">Classroom</span><h4>Class management</h4><p>Managing an exploratory class can be more complex than one based on direct instruction, as students may need more individual attention.</p></div>
+  </div>
+  <p>Moreover, a well-made final product cannot be guaranteed in a single session, which could be demotivating for students and even parents. The learning goals of the programme will need to be communicated clearly to both. These challenges are part of the effort to provide authentic learning experiences, and call for a <strong>careful balance between the operational and learning demands</strong> of the programme.</p>
+</section>
+
+<section id="recommendations">
+  <div class="section-label">Recommendations</div>
+  <h2>Summary of recommendations</h2>
+  <div class="card">
+    <span class="pill">1</span>
+    <h4 style="margin-top:4px">Create a Makers Curriculum Framework / guiding document</h4>
+    <p>Define programme goals and objectives, the intended role of making in developing students’ knowledge and skills, and how disciplinary understanding is expected to develop through these experiences. Are Makers activities intended to:</p>
+    <ul class="list">
+      <li>introduce new concepts?</li>
+      <li>reinforce concepts taught in regular science classes?</li>
+      <li>provide opportunities to apply concepts in real-world contexts?</li>
+      <li>extend understanding beyond the regular science curriculum?</li>
+    </ul>
+    <p style="margin-bottom:0">The framework then becomes the foundation for activity selection, progression and facilitation methods.</p>
+  </div>
+  <div class="card">
+    <span class="pill">2</span>
+    <h4 style="margin-top:4px">Map activities clearly across grades</h4>
+    <p style="margin-bottom:0">Based on the framework, create a mapping that gives an overview of activities within each grade and their progression. The formats shared for this review can serve as a starting point.</p>
+  </div>
+  <div class="card">
+    <span class="pill">3</span>
+    <h4 style="margin-top:4px">Adopt a pedagogy that allows exploration and design choices</h4>
+    <p>Some areas where choices can be offered:</p>
+    <ul class="list">
+      <li><strong>Materials to use.</strong> <em>e.g. paper or plastic for a parachute canopy.</em></li>
+      <li><strong>Size of materials.</strong> <em>e.g. the size of the rectangular paper for a circular fan; the fan size for a water sprinkler.</em></li>
+      <li><strong>Figuring out a step independently.</strong> <em>e.g. how would you stick a paper cylinder vertically to a base?</em></li>
+      <li><strong>A higher challenge</strong> that takes an activity one step further. <em>e.g. producing multiple sounds from a guitar; a car or shooter that goes further; a spinner that spins longer and smoother. This may need an additional slot or be set as homework.</em></li>
+      <li><strong>Solving a particular problem.</strong> <em>e.g. stabilising a wobbling fan; stopping the levitating pencil from falling off.</em></li>
+    </ul>
+  </div>
+  <div class="card">
+    <span class="pill">4</span>
+    <h4 style="margin-top:4px">Make operational changes</h4>
+    <p style="margin-bottom:0">Adjust time, space and resources to accommodate the changes in curriculum and pedagogy.</p>
+  </div>
+</section>
+
+<section id="annexure">
+  <div class="section-label">Annexure</div>
+  <h2>Examples of student exploration within activities</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Activity</th><th>Choice given</th><th>Problem faced</th><th>Concept associated</th></tr></thead>
+    <tbody>
+      <tr><td>Paper frog with folding tongue</td><td>Allow students to make the tongue on their own</td><td>Air leakage due to improper sticking</td><td>Air pressure and vacuum</td></tr>
+      <tr><td>Fan sprinkler</td><td>What size should the fan be, small or big, for it to spin?</td><td>A fan that is too small doesn’t turn in the wind; fan not spinning due to reasons such as high friction</td><td>Relationship between fan size / surface area and speed of spinning; friction</td></tr>
+      <tr><td>Magnetic pen stand</td><td>Which direction to attach the magnets?</td><td>Similar poles together make the pen drop instantly</td><td>Similar poles repel, opposite poles attract</td></tr>
+      <tr><td>Box guitar</td><td>How would you make different musical tones using the rubber bands?</td><td>–</td><td>Frequency / pitch of sound</td></tr>
+      <tr><td>Party popper / popsicle shooter</td><td>How would you shoot something further or faster?</td><td>–</td><td>Force and motion</td></tr>
+      <tr><td>Parachute</td><td>What size of canopy slows the fall? Which canopy material to use?</td><td>A smaller canopy falls faster; a heavier canopy falls faster</td><td>Surface area, air resistance, drag; weight and drag</td></tr>
+      <tr><td>Mechanical paper fan</td><td>Size of the rectangular paper to convert into a circular fan</td><td>A rectangle that is too short doesn’t make a fan</td><td>Relationship between the length of the rectangle and the circumference and diameter of the circle</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="bibliography">
+  <div class="section-label">Bibliography</div>
+  <ol class="refs">
+    <li>Clapp, E. P., Ross, J., Tishman, S., &amp; Ryan, J. O. (2016). <em>Maker-Centered Learning: Empowering Young People to Shape Their Worlds.</em> Jossey-Bass. <a href="https://www.perlego.com/book/993633/makercentered-learning-empowering-young-people-to-shape-their-worlds-pdf" target="_blank" rel="noopener">Link</a></li>
+    <li>Godhe, A. L., Lilja, P., &amp; Selwyn, N. (2019). Making sense of making: Critical issues in the integration of maker education into schools. <em>Technology, Pedagogy and Education, 28</em>(3), 317–328. <a href="https://kvasarmakerspace.se/wp-content/uploads/2019/05/Making-sense-of-making.pdf" target="_blank" rel="noopener">Link</a></li>
+    <li>Kashaka, N. D. (2024). Arts integration in STEM education: A path to STEAM. <em>Eurasian Experiment Journal of Humanities and Social Sciences, 5</em>(3), 49–52. <a href="https://www.eejournals.org/public/uploads/1730645340_2c3dfe985af633035b98.pdf" target="_blank" rel="noopener">Link</a></li>
+    <li>Rouse, R., &amp; Rouse, A. (2022). Taking the maker movement to school: A systematic review of Pre-K–12 school-based makerspace research. In <em>2022 AERA Annual Meeting</em>. AERA. <a href="https://www.sciencedirect.com/science/article/abs/pii/S1747938X21000361" target="_blank" rel="noopener">Link</a></li>
+  </ol>
+</section>
+
+<a class="back" href="pyp.html">← Back to Primary Years Programme research</a>
+</main>
+<footer>
+  <span>Fountainhead School Research</span> &nbsp;·&nbsp; All publications are for internal and academic reference
+</footer>
+</body>
+</html>
